@@ -2,3 +2,6 @@ site/
 .cache/
 .venv/
 .DS_Store
+
+planning/
+AGENTS.md
