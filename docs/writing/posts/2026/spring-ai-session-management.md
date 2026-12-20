@@ -13,7 +13,7 @@ slug: spring-ai-session-management
 
 _A New Session API for Spring AI — Structured, Compactable, Multi-Agent-Ready_
 
-**Part 7 of the [Spring AI Agentic Patterns](https://spring.io/blog/2026/04/07/spring-ai-agentic-patterns-6-memory-tools) series** completes the memory picture. After covering [Agent Skills](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills), [AskUserQuestionTool](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool), [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/), [Subagent Orchestration](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents), [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration), and [AutoMemoryTools](https://spring.io/blog/2026/04/07/spring-ai-agentic-patterns-6-memory-tools) for long-term cross-session memory, we now add the complementary **short-term layer**: Spring AI Session. Storing conversation history as a flat message list works for short exchanges but breaks down as sessions grow — naive truncation silently discards tool-call sequences mid-exchange, leaving the model with orphaned results and broken turn structure. Spring AI Session solves this by automatically recording every message, tool call, and result for the active exchange and managing the context window intelligently, while `AutoMemoryTools` retains curated facts that must survive beyond the session. A complete agent memory stack needs both; neither replaces the other.
+**Part 7 of the [Spring AI Agentic Patterns](spring-ai-agentic-patterns-6-memory-tools.md) series** completes the memory picture. After covering [Agent Skills](spring-ai-generic-agent-skills.md), [AskUserQuestionTool](spring-ai-ask-user-question-tool.md), [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md), [Subagent Orchestration](spring-ai-agentic-patterns-4-task-subagents.md), [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration), and [AutoMemoryTools](spring-ai-agentic-patterns-6-memory-tools.md) for long-term cross-session memory, we now add the complementary **short-term layer**: Spring AI Session. Storing conversation history as a flat message list works for short exchanges but breaks down as sessions grow — naive truncation silently discards tool-call sequences mid-exchange, leaving the model with orphaned results and broken turn structure. Spring AI Session solves this by automatically recording every message, tool call, and result for the active exchange and managing the context window intelligently, while `AutoMemoryTools` retains curated facts that must survive beyond the session. A complete agent memory stack needs both; neither replaces the other.
 
 <!-- more -->
 
@@ -293,7 +293,7 @@ SessionMemoryAdvisor.builder(sessionService)
 
 ## Conclusion
 
-Spring AI Session brings a structured, event-sourced **short-term memory** layer to the Spring AI ecosystem — with turn-safe compaction, LLM-powered summarization, multi-agent branch isolation, and keyword-searchable recall storage. Paired with `AutoMemoryTools` from [Part 6](https://spring.io/blog/2026/04/07/spring-ai-agentic-patterns-6-memory-tools), you now have both halves of a complete agent memory stack: a durable long-term layer for facts that outlive the session, and a coherent short-term layer for the active conversation. The library is available from the [spring-ai-community](https://github.com/spring-ai-community/spring-ai-session) organization.
+Spring AI Session brings a structured, event-sourced **short-term memory** layer to the Spring AI ecosystem — with turn-safe compaction, LLM-powered summarization, multi-agent branch isolation, and keyword-searchable recall storage. Paired with `AutoMemoryTools` from [Part 6](spring-ai-agentic-patterns-6-memory-tools.md), you now have both halves of a complete agent memory stack: a durable long-term layer for facts that outlive the session, and a coherent short-term layer for the active conversation. The library is available from the [spring-ai-community](https://github.com/spring-ai-community/spring-ai-session) organization.
 
 ---
 
@@ -306,12 +306,12 @@ Spring AI Session brings a structured, event-sourced **short-term memory** layer
 
 #### Agentic Patterns Series
 
-- **Part 1**: [Agent Skills](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills) — modular, reusable agent capabilities
-- **Part 2**: [AskUserQuestionTool](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool) — interactive agent workflows
-- **Part 3**: [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/) — structured task management
-- **Part 4**: [Subagent Orchestration](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents) — hierarchical multi-agent architectures
+- **Part 1**: [Agent Skills](spring-ai-generic-agent-skills.md) — modular, reusable agent capabilities
+- **Part 2**: [AskUserQuestionTool](spring-ai-ask-user-question-tool.md) — interactive agent workflows
+- **Part 3**: [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md) — structured task management
+- **Part 4**: [Subagent Orchestration](spring-ai-agentic-patterns-4-task-subagents.md) — hierarchical multi-agent architectures
 - **Part 5**: [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration) — building interoperable agents
-- **Part 6**: [AutoMemoryTools](https://spring.io/blog/2026/04/07/spring-ai-agentic-patterns-6-memory-tools) — persistent long-term memory across sessions
+- **Part 6**: [AutoMemoryTools](spring-ai-agentic-patterns-6-memory-tools.md) — persistent long-term memory across sessions
 - **Part 7**: Spring AI Session (this post) — structured short-term memory with turn-safe compaction
 
 ---

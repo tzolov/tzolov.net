@@ -100,6 +100,8 @@ body[data-md-color-primary][data-md-color-scheme="slate"] {
   .reading { display: block; }
   .reading h2 { margin-top: 1.4rem; }
   .md-typeset img[align] { float: none; display: block; margin-inline: auto; }
+  /* Imported articles set floats inline, so only !important overrides them. */
+  .md-typeset img[style*="float"] { float: none !important; display: block !important; margin-inline: auto !important; }
 }
 .md-typeset :is(.reading, .intro) a:not(:hover) { text-decoration: none; }
 .reading h3 a:not(:hover) { color: var(--md-default-fg-color); }
@@ -122,6 +124,8 @@ body[data-md-color-primary][data-md-color-scheme="slate"] {
   aspect-ratio: 2.55;
   object-position: center 36%;
 }
+/* Inline marks use the symbol alone. AAIF asks for this below 32px. */
+.md-typeset .inline-logo { height: 1.5em; width: auto; vertical-align: -.4em; }
 .conference-photos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

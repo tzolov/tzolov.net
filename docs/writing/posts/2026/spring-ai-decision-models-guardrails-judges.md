@@ -11,21 +11,21 @@ slug: spring-ai-decision-models-guardrails-judges
 ---
 # Decision Models in Spring AI 2.1: Yes, No, and How Sure
 
-**Spring AI:** [Decision Models](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/models/decision.html) | [Decision Extensions](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/) | [Demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/26-decision-models)
+**Spring AI:** [Decision Models](https://docs.spring.io/spring-ai/reference/2.1/models/decision.html) | [Decision Extensions](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/) | [Demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/26-decision-models)
 
 Applications often need to make decisions with a predefined set of outcomes: *Is this message a jailbreak attempt? Which team should handle this support ticket? How helpful is this answer?* A chat model can handle these tasks, but the application still has to turn its text reply into a boolean, an enum or a numeric score.
 
 <!-- more -->
 
-Last year we used a chat model and recursive advisors to implement [LLM-as-a-Judge](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post). That is still a useful approach, particularly when an evaluation requires **general knowledge**, **reasoning** or a **written explanation** of what went wrong.
+Last year we used a chat model and recursive advisors to implement [LLM-as-a-Judge](../2025/spring-ai-llm-as-judge-blog-post.md). That is still a useful approach, particularly when an evaluation requires **general knowledge**, **reasoning** or a **written explanation** of what went wrong.
 
 For many classification and evaluation tasks, however, the input contains all the information needed to make the decision. Specialized decision models can perform these tasks at comparable accuracy, with considerably lower latency and cost, and they provide typed answers together with probability information. In an [independent study](https://arxiv.org/abs/2609.26550), Jev came within three points of a frontier chat model on such tasks, at a median latency of 0.15 seconds and less than 1% of the cost. It fell behind where the verdict had to be derived, as in math, code and logic.
 
-Spring AI 2.1 adds a [`DecisionModel`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/models/decision.html) API for these decisions. It is **not a Chat Model**: a decision model works with predefined outcomes and returns typed answers with probabilities. That makes it a different programming abstraction, not only a faster model. This allows applications to incorporate model-based decisions directly into their **control flow**, without relying on text generation and parsing.
+Spring AI 2.1 adds a [`DecisionModel`](https://docs.spring.io/spring-ai/reference/2.1/models/decision.html) API for these decisions. It is **not a Chat Model**: a decision model works with predefined outcomes and returns typed answers with probabilities. That makes it a different programming abstraction, not only a faster model. This allows applications to incorporate model-based decisions directly into their **control flow**, without relying on text generation and parsing.
 
 In this article we compare a small local model with TypeSafe's hosted Jev model, and explore two practical applications: a **guardrail** and a **judge**.
 
-The API builds on the ideas we explored in [Spring AI and TypeSafe Jev](https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment) in September. They are now part of Spring AI itself and work with three providers. See [Coming from Spring AI TypeSafe](#coming-from-spring-ai-typesafe) for what moved where.
+The API builds on the ideas we explored in [Spring AI and TypeSafe Jev](spring-ai-typesafe-structured-judgment.md) in September. They are now part of Spring AI itself and work with three providers. See [Coming from Spring AI TypeSafe](#coming-from-spring-ai-typesafe) for what moved where.
 
 A big thank you goes to [Thomas Vitale](https://www.thomasvitale.com/), whose contributions shaped the `DecisionModel` API. Thomas's own post, [Decision Models in Java with Spring AI and Ollama](https://www.thomasvitale.com/decision-models-java-spring-ai/), is a good companion to this one.
 
@@ -77,7 +77,7 @@ int satisfaction = response.getScore("satisfaction").getNearestLevel();
 
 No prompt template. No JSON schema. No parser. Three typed questions, three typed answers, in one call:
 
-<a href="https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/models/decision.html"><img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20261119/decision-triage-example.svg" width="780" alt="The support triage example: a DecisionPrompt with a customer message and three questions, one call of the DecisionModel, a DecisionResponse with the probabilities of each answer, and what the code reads from them"/></a>
+<a href="https://docs.spring.io/spring-ai/reference/2.1/models/decision.html"><img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20261119/decision-triage-example.svg" width="780" alt="The support triage example: a DecisionPrompt with a customer message and three questions, one call of the DecisionModel, a DecisionResponse with the probabilities of each answer, and what the code reads from them"/></a>
 
 I ran this example with three customer messages against Ollama's `d1-omni:600m` (Local) and TypeSafe's `jev-1.14.0` (Jev), using the same application code; see [Three Providers, One API](#three-providers-one-api). For `defect`, the table reports the probability of yes. For `topic` and `satisfaction`, it reports the probability of the selected answer.
 
@@ -147,15 +147,15 @@ spring.ai.systemone.api-key=${TYPESAFE_API_KEY}
 
 Each provider is auto-configured by its own Boot starter:
 
-- **[Ollama](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/models/ollama/decision.html)**: local, no API key, `d1-omni:600m` by default.
-- **[OpenAI](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/models/openai/decision.html)**: the OpenAI Decisions API, configured under `spring.ai.openai.decision`.
-- **[System One](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/models/systemone.html)**: every server that speaks the System One protocol, such as TypeSafe, Laya, llmman and Ollama.
+- **[Ollama](https://docs.spring.io/spring-ai/reference/2.1/integrations/models/ollama/decision.html)**: local, no API key, `d1-omni:600m` by default.
+- **[OpenAI](https://docs.spring.io/spring-ai/reference/2.1/integrations/models/openai/decision.html)**: the OpenAI Decisions API, configured under `spring.ai.openai.decision`.
+- **[System One](https://docs.spring.io/spring-ai/reference/2.1/integrations/models/systemone.html)**: every server that speaks the System One protocol, such as TypeSafe, Laya, llmman and Ollama.
 
 ## Guardrails
 
 Guardrails are a natural application of yes/no questions. We can check a message for attempts to override the system instructions, requests for harmful assistance and other hazards, without asking a chat model to generate an evaluation.
 
-**The remaining examples use [Spring AI Decision Extensions](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/).** It is a Spring AI Community project: it is developed outside the core project and released on its own schedule. [0.5.0](https://github.com/spring-ai-community/spring-ai-decision-extensions/releases/tag/v0.5.0) is its first release, so its API can still change. [Support and Security](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/community/index.html#community-support) describes what that means. It depends only on the `DecisionModel` API, so it works with all three providers.
+**The remaining examples use [Spring AI Decision Extensions](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/).** It is a Spring AI Community project: it is developed outside the core project and released on its own schedule. [0.5.0](https://github.com/spring-ai-community/spring-ai-decision-extensions/releases/tag/v0.5.0) is its first release, so its API can still change. [Support and Security](https://docs.spring.io/spring-ai/reference/2.1/integrations/community/index.html#community-support) describes what that means. It depends only on the `DecisionModel` API, so it works with all three providers.
 
 ```xml
 <dependency>
@@ -209,11 +209,11 @@ A few implementation details:
     To prevent this, configure `DecisionGuardrailAdvisor.input(...)` and `output(...)` as separate advisors. The input advisor runs before session memory and the tool-calling loop, once per turn, preventing blocked messages from being stored.
 
     Note that neither configuration screens tool-call arguments or tool execution results.
-- **A refusal is marked.** It is a [`GuardrailRefusal`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/resilience/guardrails.html), new in Spring AI 2.1, so the rest of the chain can tell it from an answer: `ChatClient.entity(...)` throws a `GuardrailRefusalException` instead of parsing it, and a `StructuredOutputValidationAdvisor` does not ask the model again.
+- **A refusal is marked.** It is a [`GuardrailRefusal`](https://docs.spring.io/spring-ai/reference/2.1/resilience/guardrails.html), new in Spring AI 2.1, so the rest of the chain can tell it from an answer: `ChatClient.entity(...)` throws a `GuardrailRefusalException` instead of parsing it, and a `StructuredOutputValidationAdvisor` does not ask the model again.
 
 ## A Judge and a Second Try
 
-In the [2025 LLM-as-a-Judge article](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post), we used a second chat model with a rubric prompt, integer scales, few-shot examples and temperature zero to get a parseable evaluation. [`DecisionJudge`](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/judge/DecisionJudge/) simplifies this: define each criterion as a typed question with its own threshold, then evaluate all criteria in one call:
+In the [2025 LLM-as-a-Judge article](../2025/spring-ai-llm-as-judge-blog-post.md), we used a second chat model with a rubric prompt, integer scales, few-shot examples and temperature zero to get a parseable evaluation. [`DecisionJudge`](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/judge/DecisionJudge/) simplifies this: define each criterion as a typed question with its own threshold, then evaluate all criteria in one call:
 
 ```java
 DecisionJudge judge = DecisionJudge.builder(decisionModel)
@@ -251,7 +251,7 @@ Here is the probability of yes for `is_plausible`, on both models:
 
 Both models distinguish the plausible answer from the implausible one, but a threshold of `0.7` would reject the plausible answer on the local model. This is why the example uses `0.5`. These two examples illustrate the difference; they are not enough to calibrate a production judge.
 
-Unlike a chat-based judge, `DecisionJudge` builds its feedback from the criterion definitions; it does not generate an explanation. It identifies the failed criterion but cannot explain the specific error in the response. That is still enough to retry a failed response. [`DecisionSelfRefineAdvisor`](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/self-refine/DecisionSelfRefineAdvisor/) implements the self-refine loop from the [earlier article](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post): it evaluates each response and, when one fails, retries with the feedback:
+Unlike a chat-based judge, `DecisionJudge` builds its feedback from the criterion definitions; it does not generate an explanation. It identifies the failed criterion but cannot explain the specific error in the response. That is still enough to retry a failed response. [`DecisionSelfRefineAdvisor`](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/self-refine/DecisionSelfRefineAdvisor/) implements the self-refine loop from the [earlier article](../2025/spring-ai-llm-as-judge-blog-post.md): it evaluates each response and, when one fails, retries with the feedback:
 
 ```java
 ChatClient refiningClient = ChatClient.builder(chatModel)
@@ -279,8 +279,8 @@ For evaluations that require general knowledge, multi-step reasoning or a detail
 
 Other components already use the `DecisionModel` API:
 
-- **RAG.** `DecisionDocumentReranker` sorts the retrieved documents by asking whether each one answers the query, and `DecisionDocumentFilter` checks them before they reach the prompt. Both are part of Spring AI. [The modular RAG article](https://spring.io/blog/2026/10/02/spring-ai-modular-rag-typesafe-jev) explains the reasoning, with the earlier class names.
-- **Tool search.** [`DecisionToolIndex`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/tools/tool-search.html#decision-tool-index) picks the tool that can handle a request, and can report that no tool fits.
+- **RAG.** `DecisionDocumentReranker` sorts the retrieved documents by asking whether each one answers the query, and `DecisionDocumentFilter` checks them before they reach the prompt. Both are part of Spring AI. [The modular RAG article](spring-ai-modular-rag-typesafe-jev.md) explains the reasoning, with the earlier class names.
+- **Tool search.** [`DecisionToolIndex`](https://docs.spring.io/spring-ai/reference/2.1/tools/tool-search.html#decision-tool-index) picks the tool that can handle a request, and can report that no tool fits.
 - **Tests.** [`StubDecisionModel`](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/testing/StubDecisionModel/), from Decision Extensions, gives scripted answers, so the tests of your judges and guardrails need no model.
 
 ## Coming from Spring AI TypeSafe
@@ -325,8 +325,8 @@ As with any model-based component, the choice of model and its decision threshol
 ## Resources
 
 **Spring AI**
-- [Decision Models](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/models/decision.html) reference documentation, with the [Ollama](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/models/ollama/decision.html), [OpenAI](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/models/openai/decision.html) and [System One](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/models/systemone.html) pages
-- [Guardrails](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/resilience/guardrails.html) reference documentation
+- [Decision Models](https://docs.spring.io/spring-ai/reference/2.1/models/decision.html) reference documentation, with the [Ollama](https://docs.spring.io/spring-ai/reference/2.1/integrations/models/ollama/decision.html), [OpenAI](https://docs.spring.io/spring-ai/reference/2.1/integrations/models/openai/decision.html) and [System One](https://docs.spring.io/spring-ai/reference/2.1/integrations/models/systemone.html) pages
+- [Guardrails](https://docs.spring.io/spring-ai/reference/2.1/resilience/guardrails.html) reference documentation
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 
 **Spring AI Decision Extensions**
@@ -340,8 +340,8 @@ As with any model-based component, the choice of model and its decision threshol
 
 **Related articles**
 - [Decision Models in Java with Spring AI and Ollama](https://www.thomasvitale.com/decision-models-java-spring-ai/), by Thomas Vitale
-- [Spring AI and TypeSafe Jev: Fast, Cheap, Structured Decisions](https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment)
-- [LLM Response Evaluation with Spring AI: Building LLM-as-a-Judge Using Recursive Advisors](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post)
+- [Spring AI and TypeSafe Jev: Fast, Cheap, Structured Decisions](spring-ai-typesafe-structured-judgment.md)
+- [LLM Response Evaluation with Spring AI: Building LLM-as-a-Judge Using Recursive Advisors](../2025/spring-ai-llm-as-judge-blog-post.md)
 - [JEV-as-a-Judge: Accept When Confident, Escalate When Unsure](https://arxiv.org/abs/2609.26550) — the independent study quoted above
 
 ---

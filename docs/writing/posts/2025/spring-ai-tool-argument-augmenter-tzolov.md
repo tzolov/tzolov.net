@@ -380,10 +380,10 @@ This feature integrates seamlessly with Spring AI's existing tool calling infras
 
 ## Related Blog Posts
 
-- [Create Self-Improving AI Agents Using Spring AI Recursive Advisors](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors) - Learn how to build self-improving AI agents using recursive advisor patterns
-- [LLM-as-a-Judge Evaluation with Spring AI](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post) - Use LLMs to evaluate and assess AI response quality
-- [Tool Response Formats in Spring AI](https://spring.io/blog/2025/11/25/spring-ai-tool-response-formats) - Control and customize how tool results are formatted and returned to the LLM
-- [Semantic Tool Search in Spring AI](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov) - Dynamically discover and select the right tools using semantic search
+- [Create Self-Improving AI Agents Using Spring AI Recursive Advisors](spring-ai-recursive-advisors.md) - Learn how to build self-improving AI agents using recursive advisor patterns
+- [LLM-as-a-Judge Evaluation with Spring AI](spring-ai-llm-as-judge-blog-post.md) - Use LLMs to evaluate and assess AI response quality
+- [Tool Response Formats in Spring AI](spring-ai-tool-response-formats.md) - Control and customize how tool results are formatted and returned to the LLM
+- [Semantic Tool Search in Spring AI](spring-ai-tool-search-tools-tzolov.md) - Dynamically discover and select the right tools using semantic search
 
 ## Resources
 

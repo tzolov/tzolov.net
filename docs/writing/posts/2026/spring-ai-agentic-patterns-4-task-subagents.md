@@ -19,7 +19,7 @@ Instead of one generalist agent doing everything, delegate to specialized agents
 
 [Task tool](https://github.com/spring-ai-community/spring-ai-agent-utils/blob/0eb6e33f07cf5d0f8a06f4b31850d330078052b5/spring-ai-agent-utils/docs/TaskTools.md), part of the [spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) toolkit, is a **portable, model-agnostic** Spring AI implementation inspired by [Claude Code's subagents](https://platform.claude.com/docs/en/agent-sdk/subagents). It enables hierarchical agent architectures where specialized subagents handle focused tasks in **dedicated context windows**, returning only essential results to the parent. Beyond Claude's markdown-based format, the architecture is extensible—supporting [A2A](https://a2a-protocol.org/latest/) and other agentic protocols for heterogeneous agent orchestration (more information will be provided in a follow up post).
 
-**This is Part 4 of our Spring AI Agentic Patterns series.** We've covered [Agent Skills](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills), [AskUserQuestionTool](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool), and [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/). Now we explore hierarchical subagents.
+**This is Part 4 of our Spring AI Agentic Patterns series.** We've covered [Agent Skills](spring-ai-generic-agent-skills.md), [AskUserQuestionTool](spring-ai-ask-user-question-tool.md), and [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md). Now we explore hierarchical subagents.
 
 **Ready to dive in?** Skip to [Getting Started](#getting-started).
 
@@ -218,16 +218,16 @@ The Task tool brings hierarchical subagent architectures to Spring AI, enabling 
 - [Claude Code Subagents](https://platform.claude.com/docs/en/agent-sdk/subagents) - Original inspiration
 
 #### Series Links
-- **Part 1**: [Agent Skills](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills) - Modular, reusable capabilities
-- **Part 2**: [AskUserQuestionTool](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool) - Interactive workflows
-- **Part 3**: [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/) - Structured planning
+- **Part 1**: [Agent Skills](spring-ai-generic-agent-skills.md) - Modular, reusable capabilities
+- **Part 2**: [AskUserQuestionTool](spring-ai-ask-user-question-tool.md) - Interactive workflows
+- **Part 3**: [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md) - Structured planning
 - **Part 4**: Subagent Orchestration (this post) - Hierarchical agent architectures
 - **Part 5**: [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration) - Building interoperable agents with the Agent2Agent protocol
 - **Part (soon)**: Subagent Extension Framework (coming soon) - Protocol-agnostic agent orchestration
 
 #### Related Spring AI Blogs
-- [Dynamic Tool Discovery](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov) - Achieve 34-64% token savings
-- [Tool Argument Augmentation](https://spring.io/blog/2025/12/23/spring-ai-tool-argument-augmenter-tzolov) - Capture LLM reasoning during tool execution
+- [Dynamic Tool Discovery](../2025/spring-ai-tool-search-tools-tzolov.md) - Achieve 34-64% token savings
+- [Tool Argument Augmentation](../2025/spring-ai-tool-argument-augmenter-tzolov.md) - Capture LLM reasoning during tool execution
 
 ---
 

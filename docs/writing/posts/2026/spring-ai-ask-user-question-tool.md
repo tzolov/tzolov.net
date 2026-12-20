@@ -23,7 +23,7 @@ The **AskUserQuestionTool** addresses this. It allows the AI agent to ask clarif
 
 Spring AI's implementation brings this interactive pattern to the Java ecosystem, ensuring LLM portability—define your question handlers once and use them with OpenAI, Anthropic, Google Gemini, or any other supported model.
 
-**This is Part 2 of our Spring AI Agentic Patterns series.** In [Part 1](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills), we explored Agent Skills—modular capabilities that extend AI functionality. Now we examine AskUserQuestionTool, which transforms AI agents into collaborative partners that gather requirements interactively.
+**This is Part 2 of our Spring AI Agentic Patterns series.** In [Part 1](spring-ai-generic-agent-skills.md), we explored Agent Skills—modular capabilities that extend AI functionality. Now we examine AskUserQuestionTool, which transforms AI agents into collaborative partners that gather requirements interactively.
 
 🚀 **Want to jump right in?** Skip to the [Getting Started](#getting-started) section.
 
@@ -172,8 +172,8 @@ For web applications, use `CompletableFuture` to bridge async UI interactions wi
 **AskUserQuestionTool** transforms AI agents from assumption-based responders into collaborative partners that gather requirements before acting, delivering answers aligned with your needs on the first attempt.
 
 **Next in this series:**
-- [**TodoWriteTool**](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/) - Track multi-step workflows transparently
-- [**Subagent Orchestration**](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents) - Hierarchical multi-agent architectures
+- [**TodoWriteTool**](spring-ai-agentic-patterns-3-todowrite.md) - Track multi-step workflows transparently
+- [**Subagent Orchestration**](spring-ai-agentic-patterns-4-task-subagents.md) - Hierarchical multi-agent architectures
 - [**A2A Integration**](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration) - Building interoperable agents with the Agent2Agent protocol
 - **Subagent Extension Framework** (coming soon) - Protocol-agnostic agent orchestration
 
@@ -188,16 +188,16 @@ Start experimenting with the [ask-user-question-demo](https://github.com/spring-
 - **Claude Agent SDK**: [User Input Documentation](https://platform.claude.com/docs/en/agent-sdk/user-input#question-format)
 
 #### Series Links
-- **Part 1**: [Agent Skills](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills) - Modular, reusable capabilities
+- **Part 1**: [Agent Skills](spring-ai-generic-agent-skills.md) - Modular, reusable capabilities
 - **Part 2**: AskUserQuestion Tool (this post) - Interactive workflows
-- **Part 3**: [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/) - Structured planning
-- **Part 4**: [Subagent Orchestration](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents) - Hierarchical agent architectures
+- **Part 3**: [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md) - Structured planning
+- **Part 4**: [Subagent Orchestration](spring-ai-agentic-patterns-4-task-subagents.md) - Hierarchical agent architectures
 - **Part 5**: [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration) - Building interoperable agents with the Agent2Agent protocol
 - **Part (soon)**: Subagent Extension Framework (coming soon) - Protocol-agnostic agent orchestration
 
 #### Related Spring AI Blogs
-- [Dynamic Tool Discovery](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov) - Achieve 34-64% token savings
-- [Tool Argument Augmentation](https://spring.io/blog/2025/12/23/spring-ai-tool-argument-augmenter-tzolov) - Capture LLM reasoning during tool execution
+- [Dynamic Tool Discovery](../2025/spring-ai-tool-search-tools-tzolov.md) - Achieve 34-64% token savings
+- [Tool Argument Augmentation](../2025/spring-ai-tool-argument-augmenter-tzolov.md) - Capture LLM reasoning during tool execution
 
 ---
 

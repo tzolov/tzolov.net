@@ -23,7 +23,7 @@ Human evaluation, while accurate, is expensive, slow, and doesn't scale.
 Enter **LLM-as-a-Judge** - a powerful technique that uses LLMs themselves to evaluate the quality of AI-generated content. Research [shows](https://arxiv.org/pdf/2306.05685) that sophisticated judge models can align with human judgment up to 85%, which is actually higher than human-to-human agreement (81%).
 
 In this article, we'll explore how Spring AI's **Recursive Advisors** provide an elegant framework for implementing LLM-as-a-Judge patterns, enabling you to build self-improving AI systems with automated quality control.
-To learn more about the Recursive Advisors API, check out our previous article: [Create Self-Improving AI Agents Using Spring AI Recursive Advisors](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors).
+To learn more about the Recursive Advisors API, check out our previous article: [Create Self-Improving AI Agents Using Spring AI Recursive Advisors](spring-ai-recursive-advisors.md).
 
 > **💡 Demo**: Find the full example implementation in the [evaluation-recursive-advisor-demo](https://github.com/spring-projects/spring-ai-examples/tree/main/advisors/evaluation-recursive-advisor-demo).
 

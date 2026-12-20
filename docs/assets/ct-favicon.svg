@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Christian Tzolov</title>
+  <style>
+    svg { color: #076f64 }
+    @media (prefers-color-scheme: dark) { svg { color: #78decb } }
+  </style>
+  <g stroke="currentColor" stroke-width="8" stroke-linecap="round">
+    <path d="M49 13a25 25 0 1 0 0 38"/>
+    <path d="M21 25h23M32 25v18"/>
+  </g>
+</svg>

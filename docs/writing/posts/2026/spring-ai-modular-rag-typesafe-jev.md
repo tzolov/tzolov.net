@@ -13,9 +13,9 @@ slug: spring-ai-modular-rag-typesafe-jev
 
 **Spring AI:** [RAG Doc](https://docs.spring.io/spring-ai/reference/api/retrieval-augmented-generation.html) | [Jev Doc](https://spring-ai-community.github.io/spring-ai-typesafe/latest/) | [Demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/05-1-modular-rag)
 
-> **Update (Spring AI 2.1.0 GA):** `JevDocumentFilter` and `JevDocumentReranker` are now part of Spring AI as `DecisionDocumentFilter` and `DecisionDocumentReranker`, in the `spring-ai-rag` module, and they work with every [`DecisionModel`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/models/decision.html) provider, not only Jev. The [demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/05-1-modular-rag) already uses the new classes, so its code differs from the listings below. Spring AI TypeSafe is being archived: see [Decision Models in Spring AI 2.1: Yes, No, and How Sure](https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges) and the [migration page](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/migration/).
+> **Update (Spring AI 2.1.0 GA):** `JevDocumentFilter` and `JevDocumentReranker` are now part of Spring AI as `DecisionDocumentFilter` and `DecisionDocumentReranker`, in the `spring-ai-rag` module, and they work with every [`DecisionModel`](https://docs.spring.io/spring-ai/reference/2.1/models/decision.html) provider, not only Jev. The [demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/05-1-modular-rag) already uses the new classes, so its code differs from the listings below. Spring AI TypeSafe is being archived: see [Decision Models in Spring AI 2.1: Yes, No, and How Sure](spring-ai-decision-models-guardrails-judges.md) and the [migration page](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/migration/).
 
-In the [previous article](https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment) we introduced [Spring AI TypeSafe](https://github.com/spring-ai-community/spring-ai-typesafe) and its Jev model: typed questions in, calibrated numbers out, in a few hundred milliseconds. One row in that article's SPI table deserves its own post. `JevDocumentFilter` and `JevDocumentReranker` are `DocumentPostProcessor`s, which means they plug straight into Spring AI's **Modular RAG** pipeline.
+In the [previous article](spring-ai-typesafe-structured-judgment.md) we introduced [Spring AI TypeSafe](https://github.com/spring-ai-community/spring-ai-typesafe) and its Jev model: typed questions in, calibrated numbers out, in a few hundred milliseconds. One row in that article's SPI table deserves its own post. `JevDocumentFilter` and `JevDocumentReranker` are `DocumentPostProcessor`s, which means they plug straight into Spring AI's **Modular RAG** pipeline.
 
 <!-- more -->
 
@@ -157,7 +157,7 @@ Both components send one Jev call per passage, with the query and the passage as
 | `is_relevant` | below `0.45` | excluded |
 | `contains_answer_evidence` | above `0.55` | kept, otherwise excluded |
 
-This is the [atomic questions](https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment) idea from the previous article at work: four narrow questions, four thresholds, one call. Contradicting passages survive on purpose. If the user assumes something false, the model should see the evidence that says so. The classification is stored in the document metadata under `jev.classification`, and the thresholds are a `Policy` record you can override.
+This is the [atomic questions](spring-ai-typesafe-structured-judgment.md) idea from the previous article at work: four narrow questions, four thresholds, one call. Contradicting passages survive on purpose. If the user assumes something false, the model should see the evidence that says so. The classification is stored in the document metadata under `jev.classification`, and the thresholds are a `Policy` record you can override.
 
 [JevDocumentReranker](https://spring-ai-community.github.io/spring-ai-typesafe/latest/rag/JevDocumentReranker/) asks a single question, *could this passage answer the query?*, sorts by the score and keeps the top K. The score lands in the metadata under `jev.rerank.score`. Its focus is deliberate: whether the passage states information that answers the query, *not merely whether it covers the same subject*. That is precisely the gap between similarity and usefulness.
 
@@ -234,7 +234,7 @@ Modular RAG turns retrieval from one opaque advisor into a pipeline you can read
 - [TypeSafe cookbooks](https://docs.typesafe.ai/cookbooks) — reranking and RAG classification recipes
 
 **Related Spring AI articles**
-- [Spring AI and TypeSafe Jev: Fast, Cheap, Structured Decisions](https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment)
+- [Spring AI and TypeSafe Jev: Fast, Cheap, Structured Decisions](spring-ai-typesafe-structured-judgment.md)
 
 ---
 

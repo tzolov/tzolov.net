@@ -13,7 +13,7 @@ slug: spring-ai-typesafe-structured-judgment
 
 <img style="float: center; display: block; margin: auto; padding: 10px;" src="/assets/blog/tzolov/20260921/spring-ai-typesafe-integration-logo.png" width="800" alt="Spring AI + TypeSafe AI: Java SDK and Spring AI"/>
 
-> **Update (Spring AI 2.1.0 GA):** The ideas in this article are now part of Spring AI as the [`DecisionModel`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/models/decision.html) API, with Ollama, OpenAI and System One as providers. `Noul`, `Choice` and `Score` became `YesNoQuestion`, `ChoiceQuestion` and `ScoreQuestion`, and the `Jev…` classes carry the `Decision` prefix, in Spring AI or in [Spring AI Decision Extensions](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/). Spring AI TypeSafe is being archived, so for new code start with [Decision Models in Spring AI 2.1: Yes, No, and How Sure](https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges) and the [migration page](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/migration/).
+> **Update (Spring AI 2.1.0 GA):** The ideas in this article are now part of Spring AI as the [`DecisionModel`](https://docs.spring.io/spring-ai/reference/2.1/models/decision.html) API, with Ollama, OpenAI and System One as providers. `Noul`, `Choice` and `Score` became `YesNoQuestion`, `ChoiceQuestion` and `ScoreQuestion`, and the `Jev…` classes carry the `Decision` prefix, in Spring AI or in [Spring AI Decision Extensions](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/). Spring AI TypeSafe is being archived, so for new code start with [Decision Models in Spring AI 2.1: Yes, No, and How Sure](spring-ai-decision-models-guardrails-judges.md) and the [migration page](https://spring-ai-community.github.io/spring-ai-decision-extensions/latest/migration/).
 
 >[Reference documentation](https://spring-ai-community.github.io/spring-ai-typesafe/latest/) and [GitHub repository](https://github.com/spring-ai-community/spring-ai-typesafe)
 
@@ -119,7 +119,7 @@ TypeSafe's own [self-consistency cookbook](https://docs.typesafe.ai/cookbooks/co
 
 **Ask several narrow questions instead of one broad one**. The service reads the state once and answers every question in parallel (for negligible cost), and each answer keeps its own threshold.
 
-The clearest example is LLM-as-a-Judge. In a [previous article](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post) we built one from a second chat model and needed integer scales, few-shot examples and temperature zero to get a parseable number out of it. With typed questions that layer is gone. [JevJudge](https://spring-ai-community.github.io/spring-ai-typesafe/latest/judge/JevJudge/) is a builder of criteria, each a question plus the threshold it must clear:
+The clearest example is LLM-as-a-Judge. In a [previous article](../2025/spring-ai-llm-as-judge-blog-post.md) we built one from a second chat model and needed integer scales, few-shot examples and temperature zero to get a parseable number out of it. With typed questions that layer is gone. [JevJudge](https://spring-ai-community.github.io/spring-ai-typesafe/latest/judge/JevJudge/) is a builder of criteria, each a question plus the threshold it must clear:
 
 ```java
 JevJudge judge = JevJudge.builder(typeSafeClient)
@@ -155,7 +155,7 @@ A single "rate this 1 to 5" would have averaged the one error that mattered into
 
 ### Self-Refine: Closing the Loop
 
-[JevSelfRefineAdvisor](https://spring-ai-community.github.io/spring-ai-typesafe/latest/judge/JevSelfRefineAdvisor/) wraps the judge into the self-refine loop from the earlier [article](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post):
+[JevSelfRefineAdvisor](https://spring-ai-community.github.io/spring-ai-typesafe/latest/judge/JevSelfRefineAdvisor/) wraps the judge into the self-refine loop from the earlier [article](../2025/spring-ai-llm-as-judge-blog-post.md):
 
 <img style="float: center; display: block; margin: auto; padding: 10px;" src="/assets/blog/tzolov/20260921/jev-sefl-eval-advisor.png" width="800" alt="Spring AI + TypeSafe AI: JevSelfReflectiveAdvisor"/>
 
@@ -265,7 +265,7 @@ None of the five integrations adds a parallel abstraction. Each implements an in
 | `CallAdvisor` | [`JevSelfRefineAdvisor`](https://spring-ai-community.github.io/spring-ai-typesafe/latest/judge/JevSelfRefineAdvisor/) | judge, feed back, retry |
 | `CallAdvisor` | [`JevGuardrailAdvisor`](https://spring-ai-community.github.io/spring-ai-typesafe/latest/guardrails/JevGuardrailAdvisor/) | screen input and output, no retry |
 | `DocumentPostProcessor` | [`JevDocumentFilter`](https://spring-ai-community.github.io/spring-ai-typesafe/latest/rag/JevDocumentFilter/), [`JevDocumentReranker`](https://spring-ai-community.github.io/spring-ai-typesafe/latest/rag/JevDocumentReranker/) | triage retrieved passages for injection and relevance, then order what survives |
-| `ToolIndex` | [`JevToolIndex`](https://spring-ai-community.github.io/spring-ai-typesafe/latest/toolsearch/JevToolIndex/) | tool selection for [Dynamic Tool Discovery](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov) |
+| `ToolIndex` | [`JevToolIndex`](https://spring-ai-community.github.io/spring-ai-typesafe/latest/toolsearch/JevToolIndex/) | tool selection for [Dynamic Tool Discovery](../2025/spring-ai-tool-search-tools-tzolov.md) |
 | `Evaluator` | [`JevEvaluator`](https://spring-ai-community.github.io/spring-ai-typesafe/latest/judge/JevEvaluator/) | the `spring-ai-commons` evaluation SPI |
 
 One note on `JevToolIndex`. A `Choice` always names a winner because its probabilities sum to one, so the index asks a separate `Noul`, *does any tool apply at all?*, and can answer "none". The [tool search docs](https://spring-ai-community.github.io/spring-ai-typesafe/latest/toolsearch/JevToolIndex/) have the live comparison against a keyword baseline.
@@ -321,8 +321,8 @@ Version `0.1.0` is on Maven Central today. The [reference documentation](https:/
 - [Self-consistency cookbook](https://docs.typesafe.ai/cookbooks/consistency_noul_cookbook) — the cost and latency comparison quoted above
 
 **Related Spring AI articles**
-- [LLM Response Evaluation with Spring AI: Building LLM-as-a-Judge Using Recursive Advisors](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post)
-- [Smart Tool Selection: Achieving 34-64% Token Savings with Spring AI's Dynamic Tool Discovery](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov)
+- [LLM Response Evaluation with Spring AI: Building LLM-as-a-Judge Using Recursive Advisors](../2025/spring-ai-llm-as-judge-blog-post.md)
+- [Smart Tool Selection: Achieving 34-64% Token Savings with Spring AI's Dynamic Tool Discovery](../2025/spring-ai-tool-search-tools-tzolov.md)
 
 ---
 

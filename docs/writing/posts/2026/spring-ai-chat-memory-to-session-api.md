@@ -11,13 +11,13 @@ slug: spring-ai-chat-memory-to-session-api
 ---
 # From ChatMemory to the Session API in Spring AI 2.1
 
-**Spring AI:** [Session API](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html) | [Migrating to Session Memory](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/upgrading/session-memory.html) | [Demo](https://github.com/tzolov/spring-ai-chat-memory-to-session-demo)
+**Spring AI:** [Session API](https://docs.spring.io/spring-ai/reference/2.1/memory/session/index.html) | [Migrating to Session Memory](https://docs.spring.io/spring-ai/reference/2.1/upgrading/session-memory.html) | [Demo](https://github.com/tzolov/spring-ai-chat-memory-to-session-demo)
 
-With Spring AI 2.1, the `ChatMemory` API, its repositories and the `MessageChatMemoryAdvisor` are deprecated, and they will be removed in Spring AI 3.0.0. The deprecated types keep working until then. Their replacement is the [Session API](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html), which records a conversation as an append-only event log and builds the model's context from a view of that log.
+With Spring AI 2.1, the `ChatMemory` API, its repositories and the `MessageChatMemoryAdvisor` are deprecated, and they will be removed in Spring AI 3.0.0. The deprecated types keep working until then. Their replacement is the [Session API](https://docs.spring.io/spring-ai/reference/2.1/memory/session/index.html), which records a conversation as an append-only event log and builds the model's context from a view of that log.
 
 <!-- more -->
 
-We introduced the Session API in April as a [Spring AI Community project](https://spring.io/blog/2026/04/15/spring-ai-session-management). It is now part of Spring AI, and the move introduced several API and behaviour changes.
+We introduced the Session API in April as a [Spring AI Community project](spring-ai-session-management.md). It is now part of Spring AI, and the move introduced several API and behaviour changes.
 
 In this article we migrate a small chat application from `ChatMemory` to session memory, look at context compaction and recall, and go through the behaviour changes to check before switching. If you already use the community project, see [Migrating from the Community Project](#migrating-from-the-community-project).
 
@@ -220,7 +220,7 @@ A few implementation details:
 
 ## Recalling Conversation History
 
-Events that are no longer in the view remain available for retrieval. [`SessionService.searchEvents`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/recall.html) searches the message text of the whole session log by keyword, and `SessionRecallTools` exposes the same search to the model as the `conversation_search` tool:
+Events that are no longer in the view remain available for retrieval. [`SessionService.searchEvents`](https://docs.spring.io/spring-ai/reference/2.1/memory/session/recall.html) searches the message text of the whole session log by keyword, and `SessionRecallTools` exposes the same search to the model as the `conversation_search` tool:
 
 ```java
 ChatClient chatClient = ChatClient.builder(chatModel)
@@ -237,7 +237,7 @@ The search is keyword based and limited to a single session. It does not cover t
 
 ## Session Repositories
 
-- **JDBC.** [`JdbcSessionRepository`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/stores/session-jdbc.html) supports the five databases listed above, with idempotent, version-checked appends.
+- **JDBC.** [`JdbcSessionRepository`](https://docs.spring.io/spring-ai/reference/2.1/integrations/stores/session-jdbc.html) supports the five databases listed above, with idempotent, version-checked appends.
 - **Other stores.** Session repositories for Cassandra, Neo4j, MongoDB and Redis, as well as the HSQLDB, Oracle and SQLite dialects, are planned before 3.0.0, as the mapping table above notes. If your application depends on one of them, you can stay on `ChatMemory` for now.
 - **Custom stores.** A custom store implements `SessionRepository` and can be verified with the `AbstractSessionRepositoryContractTests` from `spring-ai-test`.
 - **Community.** [Spring AI Session Extensions](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/) already provides an experimental [Kafka repository](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/session-repositories/kafka/).
@@ -257,7 +257,7 @@ The API maps closely, but the behaviour differs in a few places that are worth c
         .forEach(message -> sessionService.appendMessage(conversationId, message));
     ```
 
-- **Tool calls are stored.** The memory advisor runs inside the tool calling loop, once per round, and the history now includes the tool calls and their results. Consequently, an advisor that is ordered around the memory advisor may see different messages than before. [The decision models article](https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges) discusses two examples, a guardrail and a self-refine advisor.
+- **Tool calls are stored.** The memory advisor runs inside the tool calling loop, once per round, and the history now includes the tool calls and their results. Consequently, an advisor that is ordered around the memory advisor may see different messages than before. [The decision models article](spring-ai-decision-models-guardrails-judges.md) discusses two examples, a guardrail and a self-refine advisor.
 - **System messages are not stored.** A system prompt is treated as configuration and has to be supplied with every request, using `defaultSystem(...)` or `.system(...)`.
 - **Sessions expire.** By default a session lives for 60 days (`spring.ai.session.time-to-live`). Expired sessions are not removed automatically, so call `sessionService.deleteExpiredSessions(Instant.now())` from a scheduler.
 - **One call per session at a time.** Calls on the same session have to be serialized by the application.
@@ -272,13 +272,13 @@ Branch isolation for sub-agents, described in the April article, was removed in 
 
 ## Beyond Conversation Memory
 
-The Session API is not limited to conversation memory. Because the set of event types is extensible, an application or a library can append [events of its own type](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/extending.html) to the log. Such events are never sent to the model. Here is an example of such a log:
+The Session API is not limited to conversation memory. Because the set of event types is extensible, an application or a library can append [events of its own type](https://docs.spring.io/spring-ai/reference/2.1/memory/session/extending.html) to the log. Such events are never sent to the model. Here is an example of such a log:
 
 <img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20261127/session-log-event-types.svg" width="850" alt="An example session log with events of several types, coloured by who writes them: MESSAGE and COMPACTION events from Spring AI, TURN.STATUS, TURN.QUESTION and TURN.ANSWER events from Spring AI Session Extensions, a SUBAGENT event from Spring AI Agent Utils and an ACME.AUDIT event from an application. Only the messages in the view are sent to the model; every other event is state, read by whoever writes it"/>
 
 Two community projects already build on this:
 
-- **Spring AI Session Extensions** stores the state of a turn in the log, using its own event types: `TURN.STATUS`, `TURN.QUESTION`, `TURN.ANSWER` and `TURN.INTERRUPT`. A tool call that waits for a person's confirmation is recorded as such a question, which is why it survives a restart. See [Human in the Loop with Spring AI 2.1](https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume) for details.
+- **Spring AI Session Extensions** stores the state of a turn in the log, using its own event types: `TURN.STATUS`, `TURN.QUESTION`, `TURN.ANSWER` and `TURN.INTERRUPT`. A tool call that waits for a person's confirmation is recorded as such a question, which is why it survives a restart. See [Human in the Loop with Spring AI 2.1](spring-ai-tool-call-confirmation-park-resume.md) for details.
 - **Spring AI Agent Utils** 0.14 implements its recall across sessions on top of the session search.
 
 ## Conclusion
@@ -290,8 +290,8 @@ For existing `ChatMemory` applications the migration is small: a different start
 ## Resources
 
 **Spring AI**
-- [Session Memory](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html) reference documentation, with the [Compaction](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/compaction.html), [Recall](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/recall.html), [System Messages](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/system-messages.html), [JDBC](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/stores/session-jdbc.html) and [Extension Points](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/extending.html) pages
-- [Migrating to Session Memory](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/upgrading/session-memory.html)
+- [Session Memory](https://docs.spring.io/spring-ai/reference/2.1/memory/session/index.html) reference documentation, with the [Compaction](https://docs.spring.io/spring-ai/reference/2.1/memory/session/compaction.html), [Recall](https://docs.spring.io/spring-ai/reference/2.1/memory/session/recall.html), [System Messages](https://docs.spring.io/spring-ai/reference/2.1/memory/session/system-messages.html), [JDBC](https://docs.spring.io/spring-ai/reference/2.1/integrations/stores/session-jdbc.html) and [Extension Points](https://docs.spring.io/spring-ai/reference/2.1/memory/session/extending.html) pages
+- [Migrating to Session Memory](https://docs.spring.io/spring-ai/reference/2.1/upgrading/session-memory.html)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 
 **Demo**
@@ -308,9 +308,9 @@ For existing `ChatMemory` applications the migration is small: a different start
 - [Session Harness Sandbox Separation](https://agentpatterns.ai/patterns/agent-design/session-harness-sandbox-separation/) — the same design as a pattern
 
 **Related articles**
-- [Spring AI Agentic Patterns (Part 7): Session API](https://spring.io/blog/2026/04/15/spring-ai-session-management)
-- [Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart](https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume)
-- [Decision Models in Spring AI 2.1: Yes, No, and How Sure](https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges)
+- [Spring AI Agentic Patterns (Part 7): Session API](spring-ai-session-management.md)
+- [Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart](spring-ai-tool-call-confirmation-park-resume.md)
+- [Decision Models in Spring AI 2.1: Yes, No, and How Sure](spring-ai-decision-models-guardrails-judges.md)
 
 ---
 

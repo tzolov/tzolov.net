@@ -129,7 +129,7 @@ The key name is configurable via `spring.ai.chat.client.tool-search-advisor.sess
 
 Three `ToolIndex` strategies are available: `regex` (lightweight, no extra dependencies, default), `lucene` (keyword search, bundled in the starter), and `vector` (embedding-based semantic search, requires a `VectorStore` bean). See the [Tool Search Tool reference documentation](https://docs.spring.io/spring-ai/reference/api/tools.html#tool-search-tool) for the full configuration surface.
 
-Our [December 2025 post](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov) covers the pattern in depth, including benchmark results showing **34–64% token reduction** across OpenAI, Anthropic, and Gemini models, and worked examples of the multi-step discovery flow. The advisor graduated from the community into core Spring AI as part of 2.0.
+Our [December 2025 post](../2025/spring-ai-tool-search-tools-tzolov.md) covers the pattern in depth, including benchmark results showing **34–64% token reduction** across OpenAI, Anthropic, and Gemini models, and worked examples of the multi-step discovery flow. The advisor graduated from the community into core Spring AI as part of 2.0.
 
 ---
 
@@ -407,8 +407,8 @@ All of it composes through one mechanism: advisor ordering. Where an advisor sit
 - [FunctionCallback → ToolCallback Migration Guide](https://docs.spring.io/spring-ai/reference/1.0/api/tools-migration.html)
 - [MCP Client Boot Starter Reference](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-client-boot-starter-docs.html)
 - [MCP Server Boot Starter Reference](https://docs.spring.io/spring-ai/reference/api/mcp/mcp-server-boot-starter-docs.html)
-- [Smart Tool Selection: 34–64% Token Savings with Dynamic Tool Discovery](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov)
-- [Spring AI Recursive Advisors](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors)
+- [Smart Tool Selection: 34–64% Token Savings with Dynamic Tool Discovery](../2025/spring-ai-tool-search-tools-tzolov.md)
+- [Spring AI Recursive Advisors](../2025/spring-ai-recursive-advisors.md)
 - [spring-ai-session: Structured Conversation Memory](https://spring-ai-community.github.io/spring-ai-session/latest/)
 
 ---

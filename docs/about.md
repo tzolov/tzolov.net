@@ -17,7 +17,15 @@ I explore that question in my writing on [session history](writing/posts/2026/sp
 
 ## Open-source work
 
-I lead [Spring AI](projects/index.md#spring-ai) and help maintain the [Model Context Protocol Java SDK](projects/index.md#mcp-java-sdk). I work on the Spring team at Broadcom. This is my independent site, and the views here are my own.
+I lead <img class="inline-logo" src="assets/spring-ai-symbol-light.svg#only-light" width="93" height="82" alt=""><img class="inline-logo" src="assets/spring-ai-symbol-dark.svg#only-dark" width="93" height="82" alt="">&nbsp;[Spring AI](projects/index.md#spring-ai), a framework for connecting Java applications to models, tools and data.
+
+In November 2024 I started an experimental Java implementation of the <img class="inline-logo" src="assets/mcp-symbol-black.svg#only-light" width="180" height="180" alt=""><img class="inline-logo" src="assets/mcp-symbol-white.svg#only-dark" width="180" height="180" alt="">&nbsp;Model Context Protocol (MCP). It became the [official MCP Java SDK](https://spring.io/blog/2025/02/14/mcp-java-sdk-released-2) in February 2025, in collaboration with Anthropic. I still [help maintain it](projects/index.md#mcp-java-sdk).
+
+I'm also an [ambassador](https://aaif.io/ambassadors) for the <img class="inline-logo" src="assets/aaif-symbol-black.svg#only-light" width="203" height="203" alt=""><img class="inline-logo" src="assets/aaif-symbol-white.svg#only-dark" width="203" height="203" alt="">&nbsp;Agentic AI Foundation (AAIF), the Linux Foundation home of MCP and other open agent projects.
+
+At the Apache Software Foundation, I'm a committer on [Apache Geode](https://geode.apache.org/) and was a committer and PMC member of [Apache Crunch](https://crunch.apache.org/about.html), a Java library for data pipelines that retired in 2020.
+
+I work on the Spring team at Broadcom. This is my independent site, and the views here are my own.
 
 ## Get in touch
 

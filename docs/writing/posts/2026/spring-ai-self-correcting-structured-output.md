@@ -291,7 +291,7 @@ Structured output in Spring AI 2.0 is the same `.entity(...)` call you already k
 - [Structured Output Converter Reference](https://docs.spring.io/spring-ai/reference/api/structured-output-converter.html)
 - [ChatClient Reference](https://docs.spring.io/spring-ai/reference/api/chatclient.html)
 - [Recursive Advisors Reference](https://docs.spring.io/spring-ai/reference/api/advisors-recursive.html) — covers `StructuredOutputValidationAdvisor`
-- [Tool Calling in Spring AI 2.0](https://spring.io/blog/2026/06/15/spring-ai-composable-tool-calling) — companion piece; tool input schemas use the same generator
+- [Tool Calling in Spring AI 2.0](spring-ai-composable-tool-calling.md) — companion piece; tool input schemas use the same generator
 - [JSON Schema Specification 2020-12](https://json-schema.org/specification-links#2020-12) — the schema dialect Spring AI generates against
 
 ---

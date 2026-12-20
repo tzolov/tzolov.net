@@ -11,7 +11,7 @@ slug: spring-ai-tool-call-confirmation-park-resume
 ---
 # Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart
 
-**Spring AI:** [Tool Call Confirmation](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/tools/confirmation.html) | [Session Extensions](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/) | [Demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/25-bank-agent-park-resume)
+**Spring AI:** [Tool Call Confirmation](https://docs.spring.io/spring-ai/reference/2.1/tools/confirmation.html) | [Session Extensions](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/) | [Demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/25-bank-agent-park-resume)
 
 A bank support agent can look up why a mortgage payment failed. That is reading, and the model may do it on its own. Collecting the payment today moves money, and a person must approve it first.
 
@@ -19,7 +19,7 @@ A bank support agent can look up why a mortgage payment failed. That is reading,
 
 Asking "may I?" is the easy part. The hard part is the wait. The approver answers minutes or hours later, maybe on another instance of the application, maybe after a restart. Whatever the agent was doing must still be there when the answer comes.
 
-In Spring AI 2.0, approving a tool call meant [user-controlled tool execution](https://spring.io/blog/2026/06/15/spring-ai-composable-tool-calling#user-controlled-tool-execution): you switch the tool loop off and run every round yourself. That is a lot to take over for one call. Spring AI 2.1 adds [tool call confirmation](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/tools/confirmation.html): you mark a tool, and the loop runs the harmless tools as before and pauses only when the model asks for a marked one.
+In Spring AI 2.0, approving a tool call meant [user-controlled tool execution](spring-ai-composable-tool-calling.md#user-controlled-tool-execution): you switch the tool loop off and run every round yourself. That is a lot to take over for one call. Spring AI 2.1 adds [tool call confirmation](https://docs.spring.io/spring-ai/reference/2.1/tools/confirmation.html): you mark a tool, and the loop runs the harmless tools as before and pauses only when the model asks for a marked one.
 
 The [2.1.0 GA announcement](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now#building-blocks-for-agents) covered it in one paragraph. This post shows how it works, and how the new community project [Spring AI Session Extensions](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/) keeps the pause in the session log, so that another process can resume it.
 
@@ -45,7 +45,7 @@ The first tool runs as before. A call of the second one pauses the loop.
 The annotation is the default rule. Two more ways cover the cases it cannot:
 
 - **Tools you do not own**, such as MCP tools, are named with a property: `spring.ai.tools.confirmation.tools=deleteFile,transferMoney`.
-- **Rules that depend on the arguments**, such as a transfer above an amount, are a [`ToolCallConfirmationPolicy`](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/tools/confirmation.html#confirmation-policy) bean.
+- **Rules that depend on the arguments**, such as a transfer above an amount, are a [`ToolCallConfirmationPolicy`](https://docs.spring.io/spring-ai/reference/2.1/tools/confirmation.html#confirmation-policy) bean.
 
 Spring Boot combines the annotation, the property and every policy bean: a call needs confirmation when any of them says so.
 
@@ -102,13 +102,13 @@ That property moves the question to your application: where do the prompt and th
 
 In one process the answer is a variable. In production it has to be a store, and the request that carries the decision has to find the pause there, on whatever instance it lands.
 
-Spring AI 2.1 already has such a store. The [Session API](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html) keeps a conversation as an append-only log of events in a database, and session memory runs inside the tool loop, so the log holds every round of a turn, including the reply that paused. What is missing is a record that says: this session is waiting for a person, and this is the question.
+Spring AI 2.1 already has such a store. The [Session API](https://docs.spring.io/spring-ai/reference/2.1/memory/session/index.html) keeps a conversation as an append-only log of events in a database, and session memory runs inside the tool loop, so the log holds every round of a turn, including the reply that paused. What is missing is a record that says: this session is waiting for a person, and this is the question.
 
 ## Park and resume
 
-[Spring AI Session Extensions](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/) adds that record. It changes nothing in Spring AI: it builds on the Session API, whose [extension points](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/extending.html#session-extending-event-types) let a library record event types of its own in the same log. It gives each session a **turn status**: whether a turn runs, and why the last one ended. A turn that waits for a person is **parked**, with its question in the log.
+[Spring AI Session Extensions](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/) adds that record. It changes nothing in Spring AI: it builds on the Session API, whose [extension points](https://docs.spring.io/spring-ai/reference/2.1/memory/session/extending.html#session-extending-event-types) let a library record event types of its own in the same log. It gives each session a **turn status**: whether a turn runs, and why the last one ended. A turn that waits for a person is **parked**, with its question in the log.
 
-**Two halves, two projects.** Everything up to here is Spring AI 2.1: tool call confirmation and the Session API are part of the core project, with its releases and support. Session Extensions is a Spring AI Community project: it is developed outside the core project and released on its own schedule. [0.11.0](https://github.com/spring-ai-community/spring-ai-session-extensions/releases/tag/v0.11.0) is its first release, so its API can still change. [Support and Security](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/integrations/community/index.html#community-support) describes what that means.
+**Two halves, two projects.** Everything up to here is Spring AI 2.1: tool call confirmation and the Session API are part of the core project, with its releases and support. Session Extensions is a Spring AI Community project: it is developed outside the core project and released on its own schedule. [0.11.0](https://github.com/spring-ai-community/spring-ai-session-extensions/releases/tag/v0.11.0) is its first release, so its API can still change. [Support and Security](https://docs.spring.io/spring-ai/reference/2.1/integrations/community/index.html#community-support) describes what that means.
 
 Add the turn advisor next to the JDBC session starter of Spring AI:
 
@@ -250,7 +250,7 @@ The balance was untouched while the turn was parked, and the tool ran once, in t
 
 ## What stays your job
 
-The framework runs the tool calls of the paused reply as they were stored. Some things it leaves to you, and the [security section](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/tools/confirmation.html#security) of the reference documentation lists them:
+The framework runs the tool calls of the paused reply as they were stored. Some things it leaves to you, and the [security section](https://docs.spring.io/spring-ai/reference/2.1/tools/confirmation.html#security) of the reference documentation lists them:
 
 - **Take the paused reply from storage the end user cannot change, never from a client request.** A client that can edit the reply can run any tool with any arguments. Reading the question from the session log, as above, follows this rule.
 - **Check who approves.** Whether this person may approve this call is a decision of your application.
@@ -274,12 +274,12 @@ The pause in this post serves one agent built with `ChatClient`. Flows across se
 
 ## Resources
 
-- [Tool Call Confirmation](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/tools/confirmation.html) in the Spring AI reference documentation
-- [Session API](https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html) in the Spring AI reference documentation
+- [Tool Call Confirmation](https://docs.spring.io/spring-ai/reference/2.1/tools/confirmation.html) in the Spring AI reference documentation
+- [Session API](https://docs.spring.io/spring-ai/reference/2.1/memory/session/index.html) in the Spring AI reference documentation
 - Spring AI Session Extensions: [Turn Status](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/turn/turn-status/), [Turns in the ChatClient](https://spring-ai-community.github.io/spring-ai-session-extensions/latest/turn/chat-client/) and the [0.11.0 release](https://github.com/spring-ai-community/spring-ai-session-extensions/releases/tag/v0.11.0)
 - [The demo](https://github.com/tzolov/voxxeddays2026-demo/tree/main/25-bank-agent-park-resume)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
-- [Tool Calling in Spring AI 2.0: A Composable, Agentic Architecture](https://spring.io/blog/2026/06/15/spring-ai-composable-tool-calling)
+- [Tool Calling in Spring AI 2.0: A Composable, Agentic Architecture](spring-ai-composable-tool-calling.md)
 
 ---
 

@@ -244,7 +244,7 @@ The measurements are collected using a custom [TokenCounterAdvisor](https://gith
 - **Both search strategies perform similarly**: Lucene and VectorStore produced comparable results, with VectorStore showing slightly better efficiency for OpenAI in this test.
 - **All models successfully completed the task**: All three models (Gemini, OpenAI, Anthropic) figured out that they needed to call `currentTime` before invoking the other tools, demonstrating correct reasoning about tool dependencies.
 - **Different tool discovery strategies**: Models exhibited varying approaches—some managed to request all necessary tools upfront, while others discovered them one by one. However, all models leveraged parallel tool calling when possible to optimize execution.
-- **Older models may struggle**: The older model versions may have difficulty with the tool search pattern, potentially missing required tools or making suboptimal discovery decisions. Consider adding a custom `systemMessageSuffix` to provide additional guidance to the model, experiment with different `ToolIndex` configurations or pair this approach with the [LLM as Judge pattern](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post) to ensure reliable and consistent behavior across different models.
+- **Older models may struggle**: The older model versions may have difficulty with the tool search pattern, potentially missing required tools or making suboptimal discovery decisions. Consider adding a custom `systemMessageSuffix` to provide additional guidance to the model, experiment with different `ToolIndex` configurations or pair this approach with the [LLM as Judge pattern](spring-ai-llm-as-judge-blog-post.md) to ensure reliable and consistent behavior across different models.
 
 ## When to Use
 
@@ -259,7 +259,7 @@ The measurements are collected using a custom [TokenCounterAdvisor](https://gith
 
 As part of Spring AI 2.0.0, the Tool Search Tool is now a first-class feature of the core Spring AI project. You can find the source in the [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) repository.
 
-Also, you can consider combining the Tool Search Tool with [LLM-as-a-Judge patterns](https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post) to ensure discovered tools actually fulfill the user's task. A judge model could evaluate whether the dynamically selected tools produced satisfactory results and improve the tool discovery if needed.
+Also, you can consider combining the Tool Search Tool with [LLM-as-a-Judge patterns](spring-ai-llm-as-judge-blog-post.md) to ensure discovered tools actually fulfill the user's task. A judge model could evaluate whether the dynamically selected tools produced satisfactory results and improve the tool discovery if needed.
 
 ## Conclusion
 
@@ -273,7 +273,7 @@ The Tool Search Tool pattern is a step toward scalable AI agents. By combining A
 - **Spring AI Tool Search Tool**: [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai)
 - **Spring AI Tools Documentation**: [Tools API Reference](https://docs.spring.io/spring-ai/reference/api/tools.html)
 - **Spring AI Recursive Advisors**: [Advisors API Reference](https://docs.spring.io/spring-ai/reference/api/advisors-recursive.html)
-- **Spring AI Recursive Advisors Blog**: [Spring AI Recursive Advisors](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors)
+- **Spring AI Recursive Advisors Blog**: [Spring AI Recursive Advisors](spring-ai-recursive-advisors.md)
 
 ---
 

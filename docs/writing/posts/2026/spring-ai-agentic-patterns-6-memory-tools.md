@@ -23,7 +23,7 @@ Agents are only as useful as what they remember. Spring AI's [Chat Memory](https
 
 `ChatMemory` and `AutoMemoryTools` are complementary—a well-configured agent uses both. `ChatMemory` keeps the full conversation window: every turn, automatically, bounded by a sliding window. `AutoMemoryTools` is the curated layer: the AI model writes only what is *worth keeping forever*—a user preference, a project decision, a behavioral correction—to a typed Markdown file that survives indefinitely. Use `ChatMemory` for the current task; use `AutoMemoryTools` for facts that should still be available next week.
 
-**This is Part 6 of our Spring AI Agentic Patterns series.** We've covered [Agent Skills](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills), [AskUserQuestionTool](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool), [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/), [Subagent Orchestration](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents), and [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration). Now we add memory that outlives the session.
+**This is Part 6 of our Spring AI Agentic Patterns series.** We've covered [Agent Skills](spring-ai-generic-agent-skills.md), [AskUserQuestionTool](spring-ai-ask-user-question-tool.md), [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md), [Subagent Orchestration](spring-ai-agentic-patterns-4-task-subagents.md), and [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration). Now we add memory that outlives the session.
 
 🚀 **Want to jump right in?** Skip to the [Quick Start](#quick-start) section.
 
@@ -330,10 +330,10 @@ All three support Anthropic Claude, Google Gemini, and OpenAI—uncomment the de
 Long-term memory is the missing layer between stateless LLM calls and truly useful agents. Add `AutoMemoryToolsAdvisor` and your agent starts accumulating knowledge that survives the session.
 
 **Series links:**
-- **Part 1**: [Agent Skills](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills) — Modular, reusable capabilities
-- **Part 2**: [AskUserQuestionTool](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool) — Interactive workflows
-- **Part 3**: [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/) — Structured planning
-- **Part 4**: [Subagent Orchestration](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents) — Hierarchical agent architectures
+- **Part 1**: [Agent Skills](spring-ai-generic-agent-skills.md) — Modular, reusable capabilities
+- **Part 2**: [AskUserQuestionTool](spring-ai-ask-user-question-tool.md) — Interactive workflows
+- **Part 3**: [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md) — Structured planning
+- **Part 4**: [Subagent Orchestration](spring-ai-agentic-patterns-4-task-subagents.md) — Hierarchical agent architectures
 - **Part 5**: [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration) — Building interoperable agents
 - **Part 6**: AutoMemoryTools (this post) — Long-term memory across sessions
 

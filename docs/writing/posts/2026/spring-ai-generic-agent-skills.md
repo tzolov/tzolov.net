@@ -57,7 +57,7 @@ This approach allows you to register hundreds of skills while keeping your conte
 
 **Reusable and Composable** - Skills can be shared across projects, version-controlled with your code, combined to create complex workflows, and extended with helper scripts and reference materials. Spring AI Skills seamlessly supports any existing Claude Code Skills.
 
-**Related Spring AI Tools:** Agent Skills work well with other Spring AI tool-based features like [Dynamic Tool Discovery](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov) for efficient tool selection and [Tool Argument Augmentation](https://spring.io/blog/2025/12/23/spring-ai-tool-argument-augmenter-tzolov) for capturing LLM reasoning during skill execution.
+**Related Spring AI Tools:** Agent Skills work well with other Spring AI tool-based features like [Dynamic Tool Discovery](../2025/spring-ai-tool-search-tools-tzolov.md) for efficient tool selection and [Tool Argument Augmentation](../2025/spring-ai-tool-argument-augmenter-tzolov.md) for capturing LLM reasoning during skill execution.
 
 ## How Spring AI Skills Work
 
@@ -250,9 +250,9 @@ The spring-ai-agent-utils implementation makes this pattern accessible to Java d
 **This is just the beginning.** The other posts in this series dive deeper into advanced agentic patterns:
 
 **Series links:**
-- [**AskUserQuestionTool**](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool) - Interactive workflows where agents gather user preferences during execution
-- [**TodoWriteTool**](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/) - Transparent, trackable agent workflows with multi-step task management
-- [**Subagent Orchestration**](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents) - Hierarchical multi-agent architectures with dedicated context windows
+- [**AskUserQuestionTool**](spring-ai-ask-user-question-tool.md) - Interactive workflows where agents gather user preferences during execution
+- [**TodoWriteTool**](spring-ai-agentic-patterns-3-todowrite.md) - Transparent, trackable agent workflows with multi-step task management
+- [**Subagent Orchestration**](spring-ai-agentic-patterns-4-task-subagents.md) - Hierarchical multi-agent architectures with dedicated context windows
 - [**A2A Integration**](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration) - Building interoperable agents with the Agent2Agent protocol
 - **Subagent Extension Framework** (coming soon) - Protocol-agnostic agent orchestration (A2A, MCP, custom)
 
@@ -280,15 +280,15 @@ Start exploring with the [example projects](https://github.com/spring-ai-communi
 
 #### Series Links
 - **Part 1**: Agent Skills (this post) - Modular, reusable capabilities
-- **Part 2**: [AskUserQuestionTool](https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool) - Interactive workflows
-- **Part 3**: [TodoWriteTool](https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite/) - Structured planning
-- **Part 4**: [Subagent Orchestration](https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents) - Hierarchical agent architectures
+- **Part 2**: [AskUserQuestionTool](spring-ai-ask-user-question-tool.md) - Interactive workflows
+- **Part 3**: [TodoWriteTool](spring-ai-agentic-patterns-3-todowrite.md) - Structured planning
+- **Part 4**: [Subagent Orchestration](spring-ai-agentic-patterns-4-task-subagents.md) - Hierarchical agent architectures
 - **Part 5**: [A2A Integration](https://spring.io/blog/2026/01/29/spring-ai-agentic-patterns-a2a-integration) - Building interoperable agents with the Agent2Agent protocol
 - **Part (soon)**: Subagent Extension Framework (coming soon) - Protocol-agnostic agent orchestration
 
 #### Related Spring AI Blogs
-- [Dynamic Tool Discovery](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov) - Achieve 34-64% token savings
-- [Tool Argument Augmentation](https://spring.io/blog/2025/12/23/spring-ai-tool-argument-augmenter-tzolov) - Capture LLM reasoning during tool execution
+- [Dynamic Tool Discovery](../2025/spring-ai-tool-search-tools-tzolov.md) - Achieve 34-64% token savings
+- [Tool Argument Augmentation](../2025/spring-ai-tool-argument-augmenter-tzolov.md) - Capture LLM reasoning during tool execution
 
 ---
 

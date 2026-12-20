@@ -126,16 +126,16 @@ For further information check the Spring AI and OpenAI reference documentations.
 
 * [Spring AI OpenAI Structured Outputs](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html#_structured_outputs)
 * [Spring AI, model-agnostic Structured Output converter](https://docs.spring.io/spring-ai/reference/api/structured-output-converter.html)
-* [Spring AI - Structured Output](https://spring.io/blog/2024/05/09/spring-ai-structured-output) (blog)
+* [Spring AI - Structured Output](spring-ai-structured-output.md) (blog)
 * [OpenAI Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs)
 
 * Spring AI Blogs:
-  * [Spring AI with Groq - a blazingly fast AI inference engine](https://spring.io/blog/2024/07/31/spring-ai-with-groq-a-blazingly-fast-ai-inference-engine)
-  * [Spring AI with Ollama Tool Support](https://spring.io/blog/2024/07/26/spring-ai-with-ollama-tool-support)
-  * [Spring AI - Structured Output](https://spring.io/blog/2024/05/09/spring-ai-structured-output)
-  * [Spring AI - Multimodality - Orbis Sensualium Pictus](https://spring.io/blog/2024/04/19/spring-ai-multimodality-orbis-sensualium-pictus)
-  * [Function Calling in Java and Spring AI using the latest Mistral AI API](https://spring.io/blog/2024/03/06/function-calling-in-java-and-spring-ai-using-the-latest-mistral-ai-api)
-  * [Spring Cloud Function for Azure Function](https://spring.io/blog/2023/02/24/spring-cloud-function-for-azure-function)
+  * [Spring AI with Groq - a blazingly fast AI inference engine](spring-ai-with-groq-a-blazingly-fast-ai-inference-engine.md)
+  * [Spring AI with Ollama Tool Support](spring-ai-with-ollama-tool-support.md)
+  * [Spring AI - Structured Output](spring-ai-structured-output.md)
+  * [Spring AI - Multimodality - Orbis Sensualium Pictus](spring-ai-multimodality-orbis-sensualium-pictus.md)
+  * [Function Calling in Java and Spring AI using the latest Mistral AI API](function-calling-in-java-and-spring-ai-using-the-latest-mistral-ai-api.md)
+  * [Spring Cloud Function for Azure Function](../2023/spring-cloud-function-for-azure-function.md)
 
 ## Conclusion
 Spring AI's support for OpenAI's Structured Outputs feature makes the AI-powered applications more reliable and easier to develop.
