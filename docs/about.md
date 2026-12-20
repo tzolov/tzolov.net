@@ -1,3 +1,7 @@
+---
+description: Christian Tzolov is an Amsterdam-based software engineer working on Spring AI, the MCP Java SDK and open-source infrastructure for agents.
+---
+
 # About
 
 I'm Christian Tzolov, a software engineer based in Amsterdam. I build open-source infrastructure that connects AI models to tools, data and applications.

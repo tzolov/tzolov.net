@@ -11,7 +11,7 @@ slug: spring-ai-agentic-patterns-3-todowrite
 ---
 # Spring AI Agentic Patterns (Part 3): Why Your AI Agent Forgets Tasks (And How to Fix It)
 
-<img style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260120/agent-todo-write-logo-2.png" width="200" />
+<img alt="Agent task planning with TodoWrite" style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260120/agent-todo-write-logo-2.png" width="200" />
 
 Have you ever asked an AI agent to perform a complex multi-step task, only to find it skipped a critical step halfway through? You're not alone.
 
@@ -32,14 +32,14 @@ The result: agents that never skip steps and workflows you can observe in real-t
 
 When an agent receives a complex task, such as "Add a dark mode toggle to the settings page and run tests", it uses `TodoWriteTool` to decompose it before execution:
 
-<img style="display: block; margin: auto;" src="/assets/blog/tzolov/20260120/todo-write-flow.png" width="800"/>
+<img alt="The agent records a plan and updates tasks as work progresses." style="display: block; margin: auto;" src="/assets/blog/tzolov/20260120/todo-write-flow.png" width="800"/>
 
 The LLM calls the tool whenever it needs to update the plan—whether creating initial tasks, marking progress, or adding newly discovered work.
 
 The tool accepts a list of todo items, each with **id**, **content** (what needs to be done), and **status**.
 Each todo item follows a simple lifecycle:
 
-<img style="display: block; margin: auto;" src="/assets/blog/tzolov/20260120/todo-write-states.png" width="400"/>
+<img alt="Tasks move from pending to in progress to completed." style="display: block; margin: auto;" src="/assets/blog/tzolov/20260120/todo-write-states.png" width="400"/>
 
 The tool enforces an important constraint: **only one task can be `in_progress` at a time**. This forces sequential, focused execution rather than scattered attempts at parallel work.
 

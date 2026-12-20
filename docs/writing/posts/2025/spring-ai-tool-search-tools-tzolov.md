@@ -15,7 +15,7 @@ As AI agents connect to more services—Slack, GitHub, Jira, MCP servers—tool 
 
 <!-- more -->
 
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20251208/spring-ai-tool-search-tool-overview.png" width="250" align="right"/>
+<img alt="Tool search selects a subset of definitions from the available tools." style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20251208/spring-ai-tool-search-tool-overview.png" width="250" align="right"/>
 
 The **[Tool Search Tool](https://www.anthropic.com/engineering/advanced-tool-use)** pattern, pioneered by Anthropic, addresses this: instead of loading all tool definitions upfront, the model discovers tools on-demand. It receives only a search tool initially, queries for capabilities when needed, and gets relevant tool definitions expanded into context. This achieves **significant token savings** while maintaining access to hundreds of tools.
 
@@ -30,7 +30,7 @@ Spring AI provides a portable abstraction that makes dynamic tool discovery work
 
 First, let's understand how Spring AI's [tool calling](https://docs.spring.io/spring-ai/reference/api/tools.html) works when using the [ToolCallingAdvisor](https://docs.spring.io/spring-ai/reference/api/advisors-recursive.html#_toolcalladvisor) - a special recursive advisor that:
 
-<img style="display: block; margin: 0px auto; padding: 15px;" src="/assets/blog/tzolov/20251208/spring-ai-tool-calling-flow.png" width="500" align="left"/>
+<img alt="The application runs the requested tool and returns its output to the model." style="display: block; margin: 0px auto; padding: 15px;" src="/assets/blog/tzolov/20251208/spring-ai-tool-calling-flow.png" width="500" align="left"/>
 
 1. **Intercepts the ChatClient request** before it reaches the LLM
 2. **Includes tool definitions** in the prompt sent to the model - for all registered tools!
@@ -52,7 +52,7 @@ The standard tool calling flow (such as `ToolCallingAdvisor`) sends **all tool d
 
 By extending Spring AI's `ToolCallingAdvisor`, we've created a `ToolSearchToolCallingAdvisor` that implements dynamic tool discovery. It intercepts the tool calling loop to selectively inject tools based on what the model discovers it needs:
 
-<img style="display: block; margin: auto;" src="/assets/blog/tzolov/20251208/spring-ai-tool-search-tool-calling-flow.png" width="600"/>
+<img alt="The agent searches for relevant tools before invoking a selected tool." style="display: block; margin: auto;" src="/assets/blog/tzolov/20251208/spring-ai-tool-search-tool-calling-flow.png" width="600"/>
 
 The flow works as follows:
 

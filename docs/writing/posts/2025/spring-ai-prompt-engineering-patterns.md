@@ -15,7 +15,7 @@ This blog post demonstrates practical implementations of Prompt Engineering tech
 
 <!-- more -->
 
-<img style="float: right; display: block; margin: auto;" src="/assets/blog/spring-ai/prompt-engineering-spring-ai.png" width="300"/>
+<img alt="Prompt engineering techniques in Spring AI" style="float: right; display: block; margin: auto;" src="/assets/blog/spring-ai/prompt-engineering-spring-ai.png" width="300"/>
 
 The examples and patterns in this article are based on the comprehensive [Prompt Engineering Guide](https://www.kaggle.com/whitepaper-prompt-engineering) that covers the theory, principles, and patterns of effective prompt engineering.
 
@@ -57,7 +57,7 @@ Find detailed information for enabling and configuring the preferred AI model in
 
 ### LLM Output Configuration
 
-<img style="float: right;" src="/assets/blog/spring-ai/chat-options-flow.jpg" width="400"/>
+<img alt="Request options override default chat model settings." style="float: right;" src="/assets/blog/spring-ai/chat-options-flow.jpg" width="400"/>
 
 Before we dive into prompt engineering techniques, it's essential to understand how to configure the LLM's output behavior. Spring AI provides several configuration options that let you control various aspects of generation through the [ChatOptions](https://docs.spring.io/spring-ai/reference/api/chatmodel.html#_chat_options) builder.
 

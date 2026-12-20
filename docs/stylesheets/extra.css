@@ -109,3 +109,6 @@ body[data-md-color-primary][data-md-color-scheme="slate"] {
 .md-post__meta, .md-typeset blockquote, .reading h2 {
   color: color-mix(in srgb, var(--md-default-fg-color) 76%, var(--md-default-bg-color));
 }
+
+/* Contain the sliding page title while it is offscreen. */
+.md-header__title { position: relative; overflow: clip; }

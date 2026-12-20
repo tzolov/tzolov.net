@@ -1,3 +1,7 @@
+---
+description: Engineering articles by Christian Tzolov on AI infrastructure, agent architecture, model evaluation and distributed systems.
+---
+
 # Blog
 
 Browse by topic or start with the [Knowledge Base](../patterns/index.md) for short design notes.

@@ -11,9 +11,9 @@ slug: spring-ai-generic-agent-skills
 ---
 # Spring AI Agentic Patterns (Part 1): Agent Skills - Modular, Reusable Capabilities
 
-#### subtitle: "LLM-Agnostic Skills That Run in Your Environment"
+*LLM-Agnostic Skills That Run in Your Environment*
 
-<img style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260105/spring-ai-agent-skills.png" width="150" />
+<img alt="Agent skills package instructions and resources for a task." style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260105/spring-ai-agent-skills.png" width="150" />
 
 Agent Skills are modular folders of instructions, scripts, and resources that AI agents can discover and load on demand. Instead of hardcoding knowledge into prompts or creating specialized tools for every task, skills provide a flexible way to extend agent capabilities.
 
@@ -239,7 +239,7 @@ Use Anthropic's native Skills when you need secure, sandboxed execution or the p
 
 **Can you use both?** Yes. You can use Anthropic's native Skills for document generation while using Generic Agent Skills for other portable capabilities in the same application. They serve different purposes and can complement each other.
 
-See the [Anthropic Skills in Spring AI](/blog/2026/01/spring-ai-anthropic-agent-skills) post for details.
+See the [Anthropic Skills in Spring AI](https://spring.io/blog/2026/01/28/apring-ai-anthropic-agentic-skills) post for details.
 
 ## Conclusion
 

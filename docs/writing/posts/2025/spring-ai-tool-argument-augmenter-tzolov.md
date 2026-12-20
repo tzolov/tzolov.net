@@ -11,7 +11,7 @@ slug: spring-ai-tool-argument-augmenter-tzolov
 ---
 # Explainable AI Agents: Capture LLM Tool Call Reasoning with Spring AI
 
-<img style="display: block; margin: 5px auto; padding: 10px;" src="/assets/blog/tzolov/20251217/spring-ai-tool-argument-augment-lifecycle.png" width="290" align="right"/>
+<img alt="Tool arguments are augmented before execution." style="display: block; margin: 5px auto; padding: 10px;" src="/assets/blog/tzolov/20251217/spring-ai-tool-argument-augment-lifecycle.png" width="290" align="right"/>
 
 When building AI agents with tool calling capabilities, developers often need insights into **why** an LLM chose a particular tool—not just which tool it selected. Understanding the model's reasoning process is important for debugging, observability, and building trustworthy AI systems.
 
@@ -30,7 +30,7 @@ This technique is useful for:
 The [Tool calling](https://docs.spring.io/spring-ai/reference/api/tools.html) (also known as function calling) allows LLMs to request the execution of external functions or APIs when they need to perform actions or retrieve information beyond their training data.
 The Spring AI Tool Calling flow when using the `ToolCallAdvisor` is:
 
-<img style="display: block; margin: auto;" src="/assets/blog/tzolov/20251217/spring-ai-sdt-tool-calling.png" width="510" align="right"/>
+<img alt="Tool calling with Spring AI" style="display: block; margin: auto;" src="/assets/blog/tzolov/20251217/spring-ai-sdt-tool-calling.png" width="510" align="right"/>
 
 1. User asks a question
 2. Spring AI's Tool Call Advisor sends available tool definitions with their original schemas to the LLM
@@ -54,7 +54,7 @@ The Tool Argument Augmenter solves this elegantly by:
 This creates a transparent layer where the LLM sees an augmented schema and provides the extra information used by the AI application, while the underlying tool remains unchanged.
 The complete flow works as follows:
 
-<img style="display: block; margin: auto;" src="/assets/blog/tzolov/20251217/spring-ai-tool-arg-augmenter.png" width="800"/>
+<img alt="Adding arguments to a tool request" style="display: block; margin: auto;" src="/assets/blog/tzolov/20251217/spring-ai-tool-arg-augmenter.png" width="800"/>
 
 1. **User Request:** User asks "What to wear in Amsterdam today?"
 2. **Tool Definition:** Tool Call Advisor adds the tool definitions with their original schemas to the request

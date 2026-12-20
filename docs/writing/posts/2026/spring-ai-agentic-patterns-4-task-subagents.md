@@ -11,7 +11,7 @@ slug: spring-ai-agentic-patterns-4-task-subagents
 ---
 # Spring AI Agentic Patterns (Part 4): Subagent Orchestration
 
-<img style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260127/subagents.png" width="200" />
+<img alt="Delegating tasks to subagents" style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260127/subagents.png" width="200" />
 
 Instead of one generalist agent doing everything, delegate to specialized agents. This keeps context windows focused—preventing the clutter that degrades performance.
 
@@ -38,7 +38,7 @@ Separate agent instances that execute in isolated context windows. Each subagent
 
 The diagram below illustrates the execution flow:
 
-<img style="display: block; margin: auto;" src="/assets/blog/tzolov/20260127/sub-agents-architecture.png" width="500"/>
+<img alt="A coordinating agent delegates tasks to workers with separate contexts." style="display: block; margin: auto;" src="/assets/blog/tzolov/20260127/sub-agents-architecture.png" width="500"/>
 
 1. **Loading:** At startup, the Task tool loads the configured subagent references, resolves their names and descriptions, and populates the agent registry.
 2. **User** sends a complex question to the main agent

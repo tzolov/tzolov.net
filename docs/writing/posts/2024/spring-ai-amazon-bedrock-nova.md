@@ -17,7 +17,7 @@ The [Amazon Bedrock Nova](https://docs.aws.amazon.com/nova/latest/userguide/what
 
 With the [Spring AI Bedrock Converse API](https://docs.spring.io/spring-ai/reference/api/chat/bedrock-converse.html) integration, developers can seamlessly connect to these advanced Nova models and build sophisticated conversational applications with minimal effort.
 
-<img src="/assets/blog/tzolov/spring-ai-bedrock-nova.jpg" width="700" align="center"/>
+<img alt="Amazon Nova models accessed through Spring AI and Bedrock" src="/assets/blog/tzolov/spring-ai-bedrock-nova.jpg" width="700" align="center"/>
 
 This blog post introduces the key features of Amazon Nova models, demonstrates their integration with Spring AI's Bedrock Converse API, and provides practical examples for text, image, video, document processing, and function calling.
 
@@ -105,7 +105,7 @@ String response = ChatClient.create(chatModel)
 ```
 
 This code processes the `test.png` image:
-<img src="/assets/blog/spring-ai/multimodal.test.png" width="50" align="center"/> with the text message `"Explain what do you see on this picture?"` and generates a response like:
+<img alt="A wire basket containing fruit" src="/assets/blog/spring-ai/multimodal.test.png" width="50" align="center"/> with the text message `"Explain what do you see on this picture?"` and generates a response like:
 
 >The image shows a close-up view of a wire fruit basket containing several pieces of fruit...
 
@@ -126,7 +126,7 @@ String response = ChatClient.create(chatModel)
     .content();
 ```
 
-This code processes the `test.video.mp4` video <img src="/assets/blog/spring-ai/test.video.jpeg" width="50" align="center"/> with the text message `"Explain what do you see in this video?"` and generates a response like:
+This code processes the `test.video.mp4` video <img alt="Chicks huddled together in the sample video" src="/assets/blog/spring-ai/test.video.jpeg" width="50" align="center"/> with the text message `"Explain what do you see in this video?"` and generates a response like:
 > The video shows a group of baby chickens, also known as chicks, huddled together on a surface ...
 
 #### Text + Document
@@ -148,7 +148,7 @@ String response = ChatClient.create(chatModel)
     .content();
 ```
 
-This code processes the `spring-ai-reference-overview.pdf` document: <img src="/assets/blog/spring-ai/test.pdf.png" width="50" align="center"/> with the text message and generates a response like:
+This code processes the `spring-ai-reference-overview.pdf` document: <img alt="A page from the Spring AI reference guide" src="/assets/blog/spring-ai/test.pdf.png" width="50" align="center"/> with the text message and generates a response like:
 
 > **Introduction:**
 > - Spring AI is designed to simplify the development of applications with artificial intelligence (AI) capabilities, aiming to avoid unnecessary complexity....
@@ -156,7 +156,7 @@ This code processes the `spring-ai-reference-overview.pdf` document: <img src="/
 ### 3. Function Calling
 Nova models support [Tool/Function Calling](https://github.com/spring-projects/spring-ai/blob/v1.0.0-M4/spring-ai-docs/src/main/antora/modules/ROOT/pages/api/functions.adoc) for integration with external tools.
 
-<img src="/assets/blog/spring-ai/function-calling-basic-flow.jpg" width="400" align="center"/>
+<img alt="The model requests a function call and the application sends the result back to the model." src="/assets/blog/spring-ai/function-calling-basic-flow.jpg" width="400" align="center"/>
 
 #### Define a Function
 ```java

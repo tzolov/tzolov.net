@@ -1,3 +1,7 @@
+---
+description: Explore open-source projects for integrating models, discovering tools, delegating tasks and preserving agent session history.
+---
+
 # Projects
 
 These are open-source projects I work on. Each example shows a design decision you can apply in your own system.

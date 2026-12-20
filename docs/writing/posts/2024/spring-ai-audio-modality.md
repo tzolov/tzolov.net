@@ -26,7 +26,7 @@ Additionally, this new multimodality opens up possibilities for innovative appli
 
 The Spring AI [Multimodality Message API](https://docs.spring.io/spring-ai/reference/api/multimodality.html) simplifies the integration of multimodal capabilities with various AI models.
 
-<img src="/assets/blog/spring-ai/spring-ai-message-api.jpg" width="600" align="center"/>
+<img alt="Spring AI message types and their relationship to model inputs" src="/assets/blog/spring-ai/spring-ai-message-api.jpg" width="600" align="center"/>
 
 Now it fully supports OpenAI’s [Audio Input](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html#_audio) and [Audio Output](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html#_output_audio) modalities, thanks in large part to community member [Thomas Vitale](https://www.linkedin.com/in/vitalethomas/), who contributed to this feature's development.
 

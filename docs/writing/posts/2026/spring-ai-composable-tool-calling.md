@@ -12,7 +12,7 @@ slug: spring-ai-composable-tool-calling
 # Tool Calling in Spring AI 2.0: A Composable, Agentic Architecture
 
 Tool calling — the ability for an AI model to invoke application-defined functions and act on the results — is the essential building block of agentic AI systems.
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-agent-loop.png" width="300" align="right"/>
+<img alt="The agent repeatedly chooses actions and observes results until the task is complete." style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-agent-loop.png" width="300" align="right"/>
 A model that can discover information, take action, and loop until a goal is reached is an agent.
 
 <!-- more -->
@@ -65,7 +65,7 @@ The reference documentation covers [all tool definition options](https://docs.sp
 
 `ToolCallingAdvisor` is a recursive advisor — an advisor that re-enters the downstream chain repeatedly until a stop condition is met. In this case, the stop condition is the model producing a response with no tool calls. `DefaultChatClient` automatically adds it to the advisor chain — exactly one `ToolAdvisor` may be present at any time — and from that point on it owns the complete tool execution lifecycle:
 
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-tool-calling-advisor-flow.png" width="800"/>
+<img alt="The tool calling advisor manages repeated model calls and tool execution." style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-tool-calling-advisor-flow.png" width="800"/>
 
 Tools are defined via `@Tool`, `@McpTool`[^1], `java.util.Function`, or `ToolCallback` — the advisor extracts their name, description, and input schema and injects the resulting **Tool Definitions** into the initial context alongside the user's question and system prompt.
 
@@ -92,7 +92,7 @@ Where you place `MessageChatMemoryAdvisor` relative to `ToolCallingAdvisor` dete
 
 To avoid duplicate writes, `ToolCallingAdvisor`'s internal conversation history must be disabled when a memory advisor sits inside the loop. **With the auto-registered `ToolCallingAdvisor`, this is automatic** — `DefaultChatClient` detects any `MemoryAdvisor` placed inside the loop and disables internal history with no additional configuration. If you construct a `ToolCallingAdvisor` manually, call `.disableInternalConversationHistory()` on the builder yourself.
 
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-tool-calling-with-inside-memory.png" width="800"/>
+<img alt="Tool calling and chat memory in the advisor chain" style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-tool-calling-with-inside-memory.png" width="800"/>
 
 Not every `ChatMemoryRepository` can persist tool messages. The repository has to know how to serialize `ToolResponseMessage` and tool call requests alongside ordinary user and assistant turns — and most current implementations only model the latter. As of 2.0, the built-in repositories that support the full message set are [InMemoryChatMemoryRepository](https://docs.spring.io/spring-ai/reference/api/chat-memory.html#_in_memory_repository), [RedisChatMemoryRepository](https://docs.spring.io/spring-ai/reference/api/chat-memory.html#_redischatmemoryrepository), and [Neo4jChatMemoryRepository](https://docs.spring.io/spring-ai/reference/api/chat-memory.html#_neo4j_chatmemoryrepository) — any of them is safe inside the loop.
 
@@ -102,7 +102,7 @@ For JDBC-backed persistence with full tool-message support — plus event-source
 
 ## Scaling to Hundreds of Tools: `ToolSearchToolCallingAdvisor`
 
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-tool-search-tool-calling-flow.png" width="400" align="right"/>
+<img alt="The agent searches for relevant tools before invoking a selected tool." style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260615/spring-ai-tool-search-tool-calling-flow.png" width="400" align="right"/>
 
 The standard `ToolCallingAdvisor` sends all registered tool definitions to the model on every request. With a small tool library that's fine. At 30+ tools — or in multi-server MCP setups where a single session may aggregate hundreds of tool definitions — it creates context bloat, accuracy degradation, and unnecessary token cost.
 
@@ -139,7 +139,7 @@ Spring AI lets you dynamically extend a tool's input schema with additional argu
 
 The primary use case is **inner thinking**: forcing the model to articulate its reasoning before executing a tool, which improves traceability and can be stored in long-term memory or used for evaluation.
 
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20251217/spring-ai-tool-arg-augmenter.png" width="600"/>
+<img alt="Adding arguments to a tool request" style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20251217/spring-ai-tool-arg-augmenter.png" width="600"/>
 
 Wrap your tools with `AugmentedToolCallbackProvider`:
 

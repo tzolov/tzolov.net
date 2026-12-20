@@ -11,7 +11,7 @@ slug: spring-ai-ask-user-question-tool
 ---
 # Spring AI Agentic Patterns (Part 2): AskUserQuestionTool - Agents That Clarify Before Acting
 
-<img style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260112/ask-user-question-tool-logo.png" width="200" />
+<img alt="Asking the user a question during a tool call" style="display: block; margin: auto;" align="right" src="/assets/blog/tzolov/20260112/ask-user-question-tool-logo.png" width="200" />
 
 Traditional AI interactions follow a common pattern: you provide a prompt, the AI makes assumptions, and produces a response. When those assumptions don't match your needs, you're left iterating through corrections. Each assumption creates rework—wasting time and context.
 
@@ -31,7 +31,7 @@ Spring AI's implementation brings this interactive pattern to the Java ecosystem
 
 [AskUserQuestionTool](https://github.com/spring-ai-community/spring-ai-agent-utils/blob/0eb6e33f07cf5d0f8a06f4b31850d330078052b5/spring-ai-agent-utils/docs/AskUserQuestionTool.md), part of the [spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) toolkit, is a portable, Spring AI implementation of [Claude Code's AskUserQuestion tool](https://platform.claude.com/docs/en/agent-sdk/user-input#question-format), enabling AI agents to ask users multiple-choice questions during execution.
 
-<img style="display: block; margin: auto;" src="/assets/blog/tzolov/20260112/ask-user-question-tool-flow.png" width="800"/>
+<img alt="The agent asks for clarification and uses the user's answer to continue the task." style="display: block; margin: auto;" src="/assets/blog/tzolov/20260112/ask-user-question-tool-flow.png" width="800"/>
 
 The tool follows a question-answer workflow:
 1. **AI generates questions** - The agent determines it needs input and constructs questions (each containing question text, header, 2-4 options, and multiSelect flag) and calls the `askUserQuestion` tool function

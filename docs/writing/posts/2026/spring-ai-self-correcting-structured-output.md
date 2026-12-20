@@ -12,7 +12,7 @@ slug: spring-ai-self-correcting-structured-output
 # Self-Correcting Structured Output in Spring AI 2.0
 
 Large language models are text-in, text-out systems — their interface is natural language.
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260622/structured-output-logo.png" width="400" align="right"/>
+<img alt="Structured output in Spring AI" style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260622/structured-output-logo.png" width="400" align="right"/>
 
 <!-- more -->
 
@@ -52,7 +52,7 @@ System.out.println(films.movies());    // ["Forrest Gump", "Cast Away", ...]
 
 Behind the scenes, Spring AI did three things: a **schema generator** turned your `ActorsFilms` record into a JSON schema, that schema was appended to the prompt's system context, and the model's JSON answer was then handed to a **type converter** that parsed it back into your record.
 
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260622/structured-output-basic.png" width="800"/>
+<img alt="A model response is converted into a typed result." style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260622/structured-output-basic.png" width="800"/>
 
 This works on every model Spring AI supports — there's nothing provider-specific about it.
 
@@ -82,7 +82,7 @@ The `spec -> spec.validateSchema()` consumer turns on a self-correcting retry lo
 
 The model sees the *specific* error on each retry. The second attempt isn't a blind re-try; the model knows what was wrong and can correct it.
 
-<img style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260622/structured-output-self-correction.png" width="800"/>
+<img alt="Schema validation errors are passed back to the model for correction." style="display: block; margin: 1px auto; padding: 7px;" src="/assets/blog/tzolov/20260622/structured-output-self-correction.png" width="800"/>
 
 This is powered by `StructuredOutputValidationAdvisor`, a [recursive advisor](https://docs.spring.io/spring-ai/reference/api/advisors-recursive.html) that's auto-registered when you call `validateSchema()`. You don't have to wire anything; the switch is the entire configuration.
 

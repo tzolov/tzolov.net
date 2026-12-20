@@ -11,7 +11,7 @@ slug: spring-ai-mcp-intro-blog
 ---
 # Connect Your AI to Everything: Spring AI's MCP Boot Starters
 
-<img style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20250901/spring-ai-mcp-annotations-banner-3.png" width="150" align="left"/>
+<img alt="Annotation-based Model Context Protocol integration in Spring AI" style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20250901/spring-ai-mcp-annotations-banner-3.png" width="150" align="left"/>
 
 The Model Context Protocol (MCP) standardizes how AI applications interact with external tools and resources.
 Spring joined the MCP ecosystem early as a key contributor, helping to develop and maintain the [official MCP Java SDK](https://modelcontextprotocol.github.io/java-sdk/) that serves as the foundation for Java-based MCP implementations.
@@ -221,7 +221,7 @@ Then list the tools and run the getTemperature.
   <img src="/assets/blog/tzolov/20250911/MCP-INSPECTOR.png" alt="MCP Capabilities" width="600" align="middle"/>
 </p>
 
-**[MCP Java SDK](https://modelcontextprotocol.io/sdk/java/mcp-client#client-features)**
+**[MCP Java SDK](https://modelcontextprotocol.github.io/java-sdk/)**
 
 Use the MCP Java SDK client to programmatically connect to the server:
 

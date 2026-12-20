@@ -78,7 +78,7 @@ Latest (1.0.0-SANPSHOT and 1.0.0-M1) versions of Spring AI provides multimodal s
 * [Ollama - (LLaVa and Baklava models)](https://docs.spring.io/spring-ai/reference/1.0/api/chat/ollama-chat.html#_multimodal)
 * [Vertex AI Gemini - (gemini-pro-1.5 model)](https://docs.spring.io/spring-ai/reference/1.0/api/chat/vertexai-gemini-chat.html#_multimodal)
 * [Anthropic Claude 3](https://docs.spring.io/spring-ai/reference/1.0/api/chat/anthropic-chat.html#_multimodal)
-* [AWS Bedrock Anthropic Claude 3](https://docs.spring.io/spring-ai/reference/1.0-SNAPSHOT/api/chat/bedrock/bedrock-anthropic3.html#_multimodal)
+* [AWS Bedrock Anthropic Claude 3](https://github.com/spring-projects/spring-ai/blob/v1.0.0-M2/spring-ai-docs/src/main/antora/modules/ROOT/pages/api/chat/bedrock/bedrock-anthropic3.adoc)
 
 ### Next steps
 

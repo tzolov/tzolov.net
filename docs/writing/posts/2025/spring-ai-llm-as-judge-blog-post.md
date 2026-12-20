@@ -11,7 +11,7 @@ slug: spring-ai-llm-as-judge-blog-post
 ---
 # LLM Response Evaluation with Spring AI: Building LLM-as-a-Judge Using Recursive Advisors
 
-<img style="display: block; margin: 5px auto; padding: 10px;" src="/assets/blog/tzolov/20251031/llm-as-a-judge-blueprint-spring-ai-logo3.png" width="250"  align="left"/>
+<img alt="Using a language model to evaluate a response" style="display: block; margin: 5px auto; padding: 10px;" src="/assets/blog/tzolov/20251031/llm-as-a-judge-blueprint-spring-ai-logo3.png" width="250"  align="left"/>
 
 The challenge of evaluating Large Language Model (LLM) outputs is critical for notoriously non-deterministic AI applications, especially as they move into production.
 
@@ -81,7 +81,7 @@ Let's examine the implementation that demonstrates advanced evaluation patterns:
 
 ### The SelfRefineEvaluationAdvisor Implementation
 
-<img style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-evaluation-advisor.png" width="300" align="right"/>
+<img alt="An evaluation advisor checks the model response and provides feedback for another attempt." style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-evaluation-advisor.png" width="300" align="right"/>
 
 This implementation demonstrates the **Direct Assessment** evaluation pattern, where a judge model evaluates individual responses using a point-wise scoring system (1-4 scale). It combines this with a **self-refinement strategy** that automatically retries failed evaluations by incorporating specific feedback into subsequent attempts, creating an iterative improvement loop.
 
@@ -293,7 +293,7 @@ RESPONSE: The current weather in Paris is sunny with a temperature of 15°C.
 Spring AI's Recursive Advisors make implementing LLM-as-a-Judge patterns both elegant and production-ready.
 The SelfRefineEvaluationAdvisor demonstrates how to build self-improving AI systems that automatically assess response quality, retry with feedback, and scale evaluation without human intervention.
 
-<img style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-advisors-chain2.png" width="600"/>
+<img alt="Spring AI advisors arranged in a request and response chain" style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-advisors-chain2.png" width="600"/>
 
 Key benefits include automated quality control, bias mitigation through separate judge models, and seamless integration with existing Spring AI applications.
 This approach provides the foundation for reliable, scalable quality assurance across chatbots, content generation, and complex AI workflows.

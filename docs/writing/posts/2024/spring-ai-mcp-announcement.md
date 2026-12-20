@@ -27,7 +27,7 @@ It helps you build agents and complex workflows on top of LLMs. LLMs frequently 
 ### General architecture
 At its core, MCP follows a client-server architecture where a host application can connect to multiple servers.
 
-<img src="/assets/blog/tzolov/spring-ai-mcp-architecture.jpg"  width="700"/>
+<img alt="An MCP client connects a Spring AI application to services exposed by MCP servers." src="/assets/blog/tzolov/spring-ai-mcp-architecture.jpg"  width="700"/>
 
 The [Spring AI MCP](https://github.com/spring-projects-experimental/spring-ai-mcp ) implements a modular architecture with the following components:
 

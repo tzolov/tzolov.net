@@ -1,3 +1,7 @@
+---
+description: Practical design notes on agent memory, tool approval, MCP, schema validation, evaluation, model integration and distributed systems.
+---
+
 # Knowledge Base
 
 Each note starts with a design decision. The linked articles show how to implement it.

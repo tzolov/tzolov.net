@@ -11,7 +11,7 @@ slug: spring-ai-recursive-advisors
 ---
 # Create Self-Improving AI Agents Using Spring AI Recursive Advisors
 
-<img style="float: center; display: block; margin: auto;" src="/assets/blog/spring-ai/advisors-flow.jpg" width="250" align="right"/>
+<img alt="Requests pass through advisors to the model, with responses returning through the chain." style="float: center; display: block; margin: auto;" src="/assets/blog/spring-ai/advisors-flow.jpg" width="250" align="right"/>
 
 The Spring AI [ChatClient](https://docs.spring.io/spring-ai/reference/1.1.1/api/chatclient.html) offers a fluent API for communicating with an AI model.
 The fluent API provides methods for building the constituent parts of a prompt that gets passed to the AI model as input.
@@ -64,7 +64,7 @@ Recursive advisors loop through the downstream advisor chain multiple times, rep
 
 The `CallAdvisorChain.copy(CallAdvisor after)` method creates a sub-chain containing only downstream advisors, enabling controlled iteration while maintaining proper ordering and observability, and preventing re-execution of upstream advisors.
 
-<img style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-recursive-advisors-flow.png" width="280"/>
+<img alt="A recursive advisor invokes the downstream chain again to refine a response." style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-recursive-advisors-flow.png" width="280"/>
 
 *The diagram illustrates how recursive advisors enable iterative processing by allowing the flow to loop back through the advisor chain multiple times. Unlike traditional single-pass execution, recursive advisors can revisit previous advisors based on response conditions, creating sophisticated iterative workflows between the client, advisors, and LLM.*
 
@@ -116,13 +116,13 @@ Spring AI 1.1.0-M4 provides two recursive advisors:
 By default, the [Spring AI Tool Execution](https://docs.spring.io/spring-ai/reference/1.1.1/api/tools.html#_framework_controlled_tool_execution) is implemented inside each `ChatModel` implementation using a `ToolCallingManager`.
 This means that the tool calling requests and response flow is opaque for the ChatClient Advisors as it happens outside the advisor execution chain.
 
-<img style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-in-chatmodel-toolcalling.png" width="400"/>
+<img alt="Tool execution inside the chat model implementation" style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-in-chatmodel-toolcalling.png" width="400"/>
 
 **ToolCallAdvisor**
 
 Leveraging the [User-Controlled tool execution](https://docs.spring.io/spring-ai/reference/1.1.1/api/tools.html#_user_controlled_tool_execution), the `ToolCallAdvisor` implements the tool calling loop within the advisor chain, providing explicit control over tool execution rather than delegating to the model's internal tool execution
 
-<img style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-advisor-toolcalling.png" width="450"/>
+<img alt="The advisor coordinates tool execution and passes the result back to the model." style="float: center; display: block; margin: auto;" src="/assets/blog/tzolov/20251031/spring-ai-advisor-toolcalling.png" width="450"/>
 
 - Loops until no more tool calls are present
 - Enables other advisors (such as Advisor ABC) to intercept and alter each tool call request and response

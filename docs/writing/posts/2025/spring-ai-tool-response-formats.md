@@ -11,7 +11,7 @@ slug: spring-ai-tool-response-formats
 ---
 # Beyond JSON: Converting Spring AI Tool Response Formats to TOON, XML, CSV, YAML, ...
 
-<img style="display: block; margin: 5px auto; padding: 10px;" src="/assets/blog/tzolov/20251124/spring-ai-tool-response-formats.png" width="450" align="left"/>
+<img alt="Tool results serialized in different formats for the model" style="display: block; margin: 5px auto; padding: 10px;" src="/assets/blog/tzolov/20251124/spring-ai-tool-response-formats.png" width="450" align="left"/>
 
 JSON is the go-to format for LLM tool responses, but recent discussions around alternative formats like [TOON](https://github.com/toon-format/toon) (Token-Oriented Object Notation) claim potential benefits in token efficiency and performance.
 While the debate continues—with [critical analyses](https://www.improvingagents.com/blog/toon-benchmarks) pointing to [context-dependent results](https://www.towardsdeeplearning.com/toon-benchmarks-a-critical-analysis-of-different-results-d2a74563adca)—the question is: how to experiment with these formats in your own Spring AI applications?
@@ -24,7 +24,7 @@ This article demonstrates **how** to configure Spring AI to convert tool respons
 
 Let's briefly review how [Spring AI Tool Calling](https://docs.spring.io/spring-ai/reference/api/tools.html#_overview) works:
 
-<img style="display: block; margin: 5px auto; padding: 5px;" src="/assets/blog/spring-ai/tools/tool-calling-01.jpg" width="500"  align="right"/>
+<img alt="The model requests a tool and receives its result in a follow-up message." style="display: block; margin: 5px auto; padding: 5px;" src="/assets/blog/spring-ai/tools/tool-calling-01.jpg" width="500"  align="right"/>
 
 1. Tool definitions (name, description, parameters schema) are added to the chat request.
 2. When the model decides to call a tool, it sends the tool name and input parameters.

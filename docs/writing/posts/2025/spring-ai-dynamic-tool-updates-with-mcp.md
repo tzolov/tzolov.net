@@ -21,7 +21,7 @@ The related example code is available here: [Dynamic Tool Update Example](https:
 
 ## Understanding the Model Context Protocol
 
-<img style="float: right; display: block; margin: auto;" src="/assets/blog/tzolov/20250504/mcp-tools-notifications.png" width="250"/>
+<img alt="The server notifies the client of a tool list change so it can refresh available tools." style="float: right; display: block; margin: auto;" src="/assets/blog/tzolov/20250504/mcp-tools-notifications.png" width="250"/>
 
 Before diving into dynamic tool updates, let's understand what MCP is and why it matters:
 

@@ -1,8 +1,12 @@
+---
+description: Conference talks, recordings and technical articles by Christian Tzolov on AI agents, model integration and the Model Context Protocol.
+---
+
 # Talks & Publications
 
 <figure class="speaker-photo">
   <img src="../assets/devoxx-stage.webp" width="2480" height="1654" alt="Christian Tzolov presenting beside the lectern at Devoxx Belgium">
-  <figcaption>Photo by <a href="https://www.ddphotography.gr/">Dimitris Doutsiopoulos</a></figcaption>
+  <figcaption>Photo by <a href="https://www.ddphotography.gr/">Dimitris Doutsiopoulos</a> · <a href="https://www.flickr.com/photos/bejug/55572460738">Devoxx Belgium</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> · WebP</figcaption>
 </figure>
 
 ## Selected talks
