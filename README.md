@@ -1,0 +1,64 @@
+# tzolov.net
+
+Source of Christian Tzolov's website, technical blog and knowledge base.
+Markdown content, built with [Zensical](https://zensical.org/).
+
+## Local preview
+
+Requires Python 3.11 or newer.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/zensical serve
+```
+
+Then open <http://localhost:8000>. For the same strict build that CI runs:
+
+```bash
+.venv/bin/zensical build --clean --strict
+```
+
+## Layout
+
+| Path | Purpose |
+|---|---|
+| `docs/` | Site content. Everything here is published. |
+| `docs/writing/posts/` | Blog posts, one Markdown file each |
+| `docs/patterns/` | Knowledge Base notes |
+| `planning/` | Roadmap, backlog and decisions. Excluded from the site. |
+| `overrides/` | Template overrides |
+| `zensical.toml` | Site configuration |
+| `.github/workflows/publish.yml` | Build and deploy to GitHub Pages |
+
+## Write a post
+
+Add a file to `docs/writing/posts/`:
+
+```markdown
+---
+date:
+  created: 2026-12-20
+categories:
+  - Agents
+slug: my-post
+draft: true
+---
+# Title
+
+Excerpt shown in the listing.
+
+<!-- more -->
+
+Rest of the post.
+```
+
+Drafts appear in the local preview and are left out of the published build.
+
+Remove `draft: true` when the article is ready. The native blog generates listings, archives and categories under `/writing/`. Keep the slug and publication year stable to preserve links.
+
+## Deployment
+
+The existing workflow runs on pushes to `main` or manual dispatch. It builds with Python 3.13 and strict mode, uploads `site/` and deploys to GitHub Pages. Local builds do not deploy.
+
+When launch is approved, select GitHub Actions under repository Settings → Pages before triggering the workflow. Configure and verify the custom domain separately. The canonical URL and `docs/CNAME` already specify tzolov.net.
