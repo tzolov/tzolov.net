@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post
 date:
   created: 2025-11-10
 categories:
-  - Engineering
+  - Evaluation
+tags:
+  - Spring AI
+  - LLM as a Judge
 slug: spring-ai-llm-as-judge-blog-post
 ---
 # LLM Response Evaluation with Spring AI: Building LLM-as-a-Judge Using Recursive Advisors

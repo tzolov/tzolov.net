@@ -40,7 +40,9 @@ Add a file to `docs/writing/posts/`:
 date:
   created: 2026-12-20
 categories:
-  - Agents
+  - Agent Architecture
+tags:
+  - Memory
 slug: my-post
 draft: true
 ---
@@ -73,3 +75,13 @@ Omit `original_url` for articles first published on tzolov.net.
 Images in `docs/assets/blog/` come from Spring's static assets, Spring AI
 documentation (v1.0.0-M4 and v1.1.0), Spring AI Examples and Spring Cloud
 Stream Applications. The five Anthropic workflow diagrams remain external.
+
+## Organizing articles
+
+Choose one category based on the main design question. Use the headings in
+[the Knowledge Base](docs/patterns/index.md) as the category list. Add tags
+for technologies and specific techniques. Reuse existing spellings.
+
+Each category has a native archive under `/writing/category/`. When adding
+a category, link the archive from the blog and add a short Knowledge Base
+note with a concrete example and a link to a working implementation.

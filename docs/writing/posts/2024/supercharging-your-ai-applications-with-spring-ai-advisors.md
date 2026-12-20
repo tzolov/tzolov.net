@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/10/02/supercharging-your-ai-applicatio
 date:
   created: 2024-10-02
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Advisors
 slug: supercharging-your-ai-applications-with-spring-ai-advisors
 ---
 # Supercharging Your AI Applications with Spring AI Advisors

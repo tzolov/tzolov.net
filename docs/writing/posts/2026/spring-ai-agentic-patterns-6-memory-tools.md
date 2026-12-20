@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/04/07/spring-ai-agentic-patterns-6-mem
 date:
   created: 2026-04-07
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Memory
 slug: spring-ai-agentic-patterns-6-memory-tools
 ---
 # Spring AI Agentic Patterns (Part 6): AutoMemoryTools — Persistent Agent Memory Across Sessions

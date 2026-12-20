@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/04/15/spring-ai-session-management
 date:
   created: 2026-04-15
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Memory
 slug: spring-ai-session-management
 ---
 # Spring AI Agentic Patterns (Part 7): Session API — Event-Sourced Short-Term Memory with Context Compaction

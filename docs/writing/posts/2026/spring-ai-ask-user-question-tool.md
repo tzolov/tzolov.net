@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool
 date:
   created: 2026-01-16
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Human in the Loop
 slug: spring-ai-ask-user-question-tool
 ---
 # Spring AI Agentic Patterns (Part 2): AskUserQuestionTool - Agents That Clarify Before Acting

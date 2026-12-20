@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/04/14/spring-ai-prompt-engineering-pat
 date:
   created: 2025-04-14
 categories:
-  - Engineering
+  - AI Infrastructure
+tags:
+  - Spring AI
+  - Prompt Engineering
 slug: spring-ai-prompt-engineering-patterns
 ---
 # Prompt Engineering Techniques with Spring AI

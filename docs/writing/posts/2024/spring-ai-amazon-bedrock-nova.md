@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/12/10/spring-ai-amazon-bedrock-nova
 date:
   created: 2024-12-10
 categories:
-  - Engineering
+  - AI Infrastructure
+tags:
+  - Spring AI
+  - Amazon Bedrock
 slug: spring-ai-amazon-bedrock-nova
 ---
 # Introducing Spring AI Amazon Bedrock Nova Integration via Converse API

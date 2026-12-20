@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/08/20/spring-ai-with-nvidia-llm-api
 date:
   created: 2024-08-20
 categories:
-  - Engineering
+  - AI Infrastructure
+tags:
+  - Spring AI
+  - NVIDIA
 slug: spring-ai-with-nvidia-llm-api
 ---
 # Spring AI with NVIDIA LLM API

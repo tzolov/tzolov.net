@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzol
 date:
   created: 2025-12-11
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Tool Discovery
 slug: spring-ai-tool-search-tools-tzolov
 ---
 # Smart Tool Selection: Achieving 34-64% Token Savings with Spring AI's Dynamic Tool Discovery

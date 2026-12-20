@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/12/11/spring-ai-mcp-announcement
 date:
   created: 2024-12-11
 categories:
-  - Engineering
+  - Model Context Protocol
+tags:
+  - Spring AI
+  - Java SDK
 slug: spring-ai-mcp-announcement
 ---
 # Announcing Spring AI MCP: A Java SDK for the Model Context Protocol

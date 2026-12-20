@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2023/02/24/spring-cloud-function-for-azure-
 date:
   created: 2023-02-24
 categories:
-  - Engineering
+  - Distributed Systems
+tags:
+  - Spring Cloud Function
+  - Azure Functions
 slug: spring-cloud-function-for-azure-function
 ---
 # Spring Cloud Function for Azure Function

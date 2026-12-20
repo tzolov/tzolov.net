@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors
 date:
   created: 2025-11-04
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Recursive Advisors
 slug: spring-ai-recursive-advisors
 ---
 # Create Self-Improving AI Agents Using Spring AI Recursive Advisors

@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardr
 date:
   created: 2026-11-26
 categories:
-  - Engineering
+  - Evaluation
+tags:
+  - Spring AI
+  - Guardrails
 slug: spring-ai-decision-models-guardrails-judges
 ---
 # Decision Models in Spring AI 2.1: Yes, No, and How Sure

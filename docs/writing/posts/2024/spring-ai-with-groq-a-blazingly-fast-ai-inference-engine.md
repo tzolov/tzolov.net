@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/07/31/spring-ai-with-groq-a-blazingly-
 date:
   created: 2024-07-31
 categories:
-  - Engineering
+  - AI Infrastructure
+tags:
+  - Spring AI
+  - Groq
 slug: spring-ai-with-groq-a-blazingly-fast-ai-inference-engine
 ---
 # Spring AI with Groq - a blazingly fast AI inference engine

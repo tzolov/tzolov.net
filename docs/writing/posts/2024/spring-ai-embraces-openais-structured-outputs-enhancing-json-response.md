@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/08/09/spring-ai-embraces-openais-struc
 date:
   created: 2024-08-09
 categories:
-  - Engineering
+  - Structured Output
+tags:
+  - Spring AI
+  - OpenAI
 slug: spring-ai-embraces-openais-structured-outputs-enhancing-json-response
 ---
 # Spring AI Embraces OpenAI's Structured Outputs: Enhancing JSON Response Reliability

@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/12/05/spring-ai-audio-modality
 date:
   created: 2024-12-05
 categories:
-  - Engineering
+  - AI Infrastructure
+tags:
+  - Spring AI
+  - OpenAI
 slug: spring-ai-audio-modality
 ---
 # Audio Multimodality: Expanding AI Interaction with Spring AI and OpenAI

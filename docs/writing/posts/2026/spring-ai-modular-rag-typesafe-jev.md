@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/10/02/spring-ai-modular-rag-typesafe-j
 date:
   created: 2026-10-02
 categories:
-  - Engineering
+  - Evaluation
+tags:
+  - Spring AI
+  - RAG
 slug: spring-ai-modular-rag-typesafe-jev
 ---
 # Spring AI Modular RAG and TypeSafe Jev: Retrieve More, Keep Only What Answers

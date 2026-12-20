@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/06/15/spring-ai-composable-tool-callin
 date:
   created: 2026-06-15
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Tool Calling Loop
 slug: spring-ai-composable-tool-calling
 ---
 # Tool Calling in Spring AI 2.0: A Composable, Agentic Architecture

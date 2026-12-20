@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/03/06/function-calling-in-java-and-spr
 date:
   created: 2024-03-06
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Mistral AI
 slug: function-calling-in-java-and-spring-ai-using-the-latest-mistral-ai-api
 ---
 # Function Calling in Java and Spring AI using the latest Mistral AI API

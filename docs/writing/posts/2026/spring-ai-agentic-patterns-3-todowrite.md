@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-tod
 date:
   created: 2026-01-20
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Task Planning
 slug: spring-ai-agentic-patterns-3-todowrite
 ---
 # Spring AI Agentic Patterns (Part 3): Why Your AI Agent Forgets Tasks (And How to Fix It)

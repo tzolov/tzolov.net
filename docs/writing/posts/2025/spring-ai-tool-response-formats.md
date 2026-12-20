@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/11/25/spring-ai-tool-response-formats
 date:
   created: 2025-11-25
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Serialization
 slug: spring-ai-tool-response-formats
 ---
 # Beyond JSON: Converting Spring AI Tool Response Formats to TOON, XML, CSV, YAML, ...

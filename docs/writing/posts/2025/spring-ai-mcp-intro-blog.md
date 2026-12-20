@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/09/16/spring-ai-mcp-intro-blog
 date:
   created: 2025-09-16
 categories:
-  - Engineering
+  - Model Context Protocol
+tags:
+  - Spring AI
+  - Spring Boot
 slug: spring-ai-mcp-intro-blog
 ---
 # Connect Your AI to Everything: Spring AI's MCP Boot Starters

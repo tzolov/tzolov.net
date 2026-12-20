@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/07/26/spring-ai-with-ollama-tool-suppo
 date:
   created: 2024-07-26
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Ollama
 slug: spring-ai-with-ollama-tool-support
 ---
 # Spring AI with Ollama Tool Support

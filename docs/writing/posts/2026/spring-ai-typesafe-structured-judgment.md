@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-ju
 date:
   created: 2026-09-21
 categories:
-  - Engineering
+  - Evaluation
+tags:
+  - Spring AI
+  - TypeSafe Jev
 slug: spring-ai-typesafe-structured-judgment
 ---
 # Spring AI and TypeSafe Jev: Fast, Cheap, Structured Decisions

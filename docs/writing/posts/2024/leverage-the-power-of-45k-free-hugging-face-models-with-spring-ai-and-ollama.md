@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/10/22/leverage-the-power-of-45k-free-h
 date:
   created: 2024-10-22
 categories:
-  - Engineering
+  - AI Infrastructure
+tags:
+  - Spring AI
+  - Ollama
 slug: leverage-the-power-of-45k-free-hugging-face-models-with-spring-ai-and-ollama
 ---
 # Leverage the Power of 45k, free, Hugging Face Models with Spring AI and Ollama

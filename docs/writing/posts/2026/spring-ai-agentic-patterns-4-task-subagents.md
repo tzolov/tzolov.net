@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-tas
 date:
   created: 2026-01-27
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Subagents
 slug: spring-ai-agentic-patterns-4-task-subagents
 ---
 # Spring AI Agentic Patterns (Part 4): Subagent Orchestration

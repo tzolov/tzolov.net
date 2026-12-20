@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/05/04/spring-ai-dynamic-tool-updates-w
 date:
   created: 2025-05-04
 categories:
-  - Engineering
+  - Model Context Protocol
+tags:
+  - Spring AI
+  - Tool Discovery
 slug: spring-ai-dynamic-tool-updates-with-mcp
 ---
 # Dynamic Tool Updates in Spring AI's Model Context Protocol

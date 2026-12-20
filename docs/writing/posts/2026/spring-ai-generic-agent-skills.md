@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills
 date:
   created: 2026-01-13
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Agent Skills
 slug: spring-ai-generic-agent-skills
 ---
 # Spring AI Agentic Patterns (Part 1): Agent Skills - Modular, Reusable Capabilities

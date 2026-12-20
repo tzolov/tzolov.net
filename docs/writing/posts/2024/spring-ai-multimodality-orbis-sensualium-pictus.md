@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2024/04/19/spring-ai-multimodality-orbis-se
 date:
   created: 2024-04-19
 categories:
-  - Engineering
+  - AI Infrastructure
+tags:
+  - Spring AI
+  - Multimodality
 slug: spring-ai-multimodality-orbis-sensualium-pictus
 ---
 # Spring AI - Multimodality - Orbis Sensualium Pictus

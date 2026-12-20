@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2020/12/14/case-study-change-data-capture-c
 date:
   created: 2020-12-14
 categories:
-  - Engineering
+  - Distributed Systems
+tags:
+  - Spring Cloud Stream
+  - Change Data Capture
 slug: case-study-change-data-capture-cdc-analysis-with-cdc-debezium-source-and-analytics-sink-in-real-time
 ---
 # Case Study: Change Data Capture (CDC) Analysis with CDC Debezium source and Analytics sink in Real-Time

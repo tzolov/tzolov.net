@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/01/21/spring-ai-agentic-patterns
 date:
   created: 2025-01-21
 categories:
-  - Engineering
+  - Agent Architecture
+tags:
+  - Spring AI
+  - Workflows
 slug: spring-ai-agentic-patterns
 ---
 # Building Effective Agents with Spring AI (Part 1)

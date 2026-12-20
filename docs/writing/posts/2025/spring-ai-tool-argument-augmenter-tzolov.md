@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2025/12/23/spring-ai-tool-argument-augmente
 date:
   created: 2025-12-23
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Tool Arguments
 slug: spring-ai-tool-argument-augmenter-tzolov
 ---
 # Explainable AI Agents: Capture LLM Tool Call Reasoning with Spring AI

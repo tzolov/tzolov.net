@@ -3,7 +3,10 @@ original_url: https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation
 date:
   created: 2026-11-24
 categories:
-  - Engineering
+  - Tool Calling
+tags:
+  - Spring AI
+  - Human in the Loop
 slug: spring-ai-tool-call-confirmation-park-resume
 ---
 # Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart
