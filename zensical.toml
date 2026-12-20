@@ -17,6 +17,9 @@ nav = [
 [project.theme]
 custom_dir = "overrides"
 language = "en"
+logo = "assets/ct.svg"
+favicon = "assets/ct.svg"
+font = false
 features = [
   "navigation.tabs",
   "navigation.instant",

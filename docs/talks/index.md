@@ -1,5 +1,10 @@
 # Talks & Publications
 
+<figure class="speaker-photo">
+  <img src="../assets/devoxx-stage.webp" width="2480" height="1654" alt="Christian Tzolov presenting beside the lectern at Devoxx Belgium">
+  <figcaption>Photo by <a href="https://www.ddphotography.gr/">Dimitris Doutsiopoulos</a></figcaption>
+</figure>
+
 ## Selected talks
 
 - **May 2026 · GeeCON, Kraków** — [Building Self-Correcting AI Agents](https://2026.geecon.org/speakers/info.html?id=1058). How an agent can use feedback to refine its answer over several attempts.
