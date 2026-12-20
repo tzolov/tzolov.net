@@ -6,11 +6,13 @@ description: Conference talks, recordings and technical articles by Christian Tz
 
 <figure class="speaker-photo">
   <img src="../assets/devoxx-stage.webp" width="2480" height="1654" alt="Christian Tzolov presenting beside the lectern at Devoxx Belgium">
-  <figcaption>Photo by <a href="https://www.ddphotography.gr/">Dimitris Doutsiopoulos</a> · <a href="https://www.flickr.com/photos/bejug/55572460738">Devoxx Belgium</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> · WebP</figcaption>
+  <figcaption><a href="../about/#photo-credits" aria-label="Photo credits and license">Photo</a> by <a href="https://www.ddphotography.gr/">Dimitris Doutsiopoulos</a></figcaption>
 </figure>
 
 ## Selected talks
 
+- **October 2026 · Devoxx Belgium, Antwerp** — [Agent Loops, Decoded](https://m.devoxx.com/events/dvbe26/talks/17786/agent-loops-decoded-fundamentals-to-agentic-patterns-in-spring-ai). A live-coded deep dive from a first model call to tool discovery, evaluation loops and subagents. [Recording](https://youtu.be/Q91obeWeWNQ) · [Slides](https://speakerdeck.com/tzolov/agentic-engineering-and-tooling-agentic-engineering-and-tooling-deep-dive-180min-216-agent-loops-decoded-fundamentals-to-agentic-patterns-in-spring-ai)
+- **October 2026 · Devoxx Belgium, Antwerp** — [Exquisite Evals for Skills & MCPs](https://m.devoxx.com/events/dvbe26/talks/21690/exquisite-evals-for-skills-&-mcps), with James Ward. How to measure whether a skill or an MCP server makes an agent more accurate and uses fewer tokens. [Recording](https://youtu.be/mebPFAKSpzw)
 - **May 2026 · GeeCON, Kraków** — [Building Self-Correcting AI Agents](https://2026.geecon.org/speakers/info.html?id=1058). How an agent can use feedback to refine its answer over several attempts.
 - **April 2026 · Spring I/O, Barcelona** — [The Spring AI Ecosystem in 2026](https://2026.springio.net/sessions/the-spring-ai-ecosystem-in-2026-from-foundations-to-agents/), with Mark Pollack and Dariusz Jędrzejczyk. How context, tools and memory fit together in an agent.
 - **April 2026 · Voxxed Days Amsterdam** — [Watch the recording](https://youtu.be/48Ht5lE1jno) of my deep dive into integrating AI into Java applications, from the first model call to agent design.

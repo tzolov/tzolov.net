@@ -12,7 +12,7 @@ This site is where I write about that work in my own voice. It covers agent arch
 
 ## Before AI
 
-I came to AI from distributed systems and data infrastructure. At Pivotal I worked as a technical architect on big data and Hadoop platforms ([ApacheCon 2015](https://apacheconcore2015.sched.com/christian_tzolov.6ltm0s4)). I later worked on Spring Cloud Data Flow, Spring Cloud Stream applications and Spring Integration ([GOTO profile](https://gotopia.tech/experts/1817/christian-tzolov)), and on tooling for Apache Geode, HAWQ and TensorFlow pipelines ([GitHub](https://github.com/tzolov)).
+I came to AI from distributed systems and data infrastructure. At Pivotal I worked as a technical architect on big data and Hadoop platforms ([ApacheCon 2015](https://apacheconcore2015.sched.com/christian_tzolov.6ltm0s4)). I later worked full time on Spring Cloud Data Flow for years, worked on Spring Cloud Stream applications, and contributed to Spring Integration part of the time ([GOTO profile](https://gotopia.tech/experts/1817/christian-tzolov)), and on tooling for Apache Geode, HAWQ and TensorFlow pipelines ([GitHub](https://github.com/tzolov)).
 
 I am a committer and PMC member at the [Apache Software Foundation](https://spring.io/team/tzolov), including Apache Crunch.
 

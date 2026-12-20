@@ -18,7 +18,7 @@ I build open-source infrastructure for AI agents. I write about how agents use t
 
 <figure class="speaker-photo">
   <img src="assets/devoxx-portrait.webp" width="1654" height="2480" alt="Christian Tzolov speaking at Devoxx Belgium">
-  <figcaption>Photo by <a href="https://www.ddphotography.gr/">Dimitris Doutsiopoulos</a> · <a href="https://www.flickr.com/photos/bejug/55572460658">Devoxx Belgium</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> · WebP</figcaption>
+  <figcaption><a href="about/#photo-credits" aria-label="Photo credits and license">Photo</a> by <a href="https://www.ddphotography.gr/">Dimitris Doutsiopoulos</a></figcaption>
 </figure>
 
 </div>

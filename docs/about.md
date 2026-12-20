@@ -11,9 +11,9 @@ description: Christian Tzolov is an Amsterdam-based software engineer working on
 
 I'm Christian Tzolov, a software engineer based in Amsterdam. I build open-source infrastructure that connects AI models to tools, data and applications.
 
-My background is in [distributed systems and data integration](https://gotopia.tech/experts/1817/christian-tzolov). I worked on Spring Integration and Spring Cloud Data Flow. Agents face a familiar distributed systems problem. If a process stops halfway through an operation, how can it resume without repeating an action?
+My background is in [distributed systems and data integration](https://gotopia.tech/experts/1817/christian-tzolov). I worked full time on Spring Cloud Data Flow for years, and contributed to Spring Integration along the way. Many agent orchestration problems look familiar from there. An agent that waits hours for an approval may continue in another process, so its state has to live outside the one that started the work. When it resumes, it must not run the same action twice.
 
-I explore that question in my writing on [session history](writing/posts/2026/spring-ai-session-management.md) and [tool calls that survive a restart](writing/posts/2026/spring-ai-tool-call-confirmation-park-resume.md).
+I write about this in my articles on [session history](writing/posts/2026/spring-ai-session-management.md) and [tool calls that survive a restart](writing/posts/2026/spring-ai-tool-call-confirmation-park-resume.md).
 
 ## Open-source work
 
@@ -32,3 +32,7 @@ I work on the Spring team at Broadcom. This is my independent site, and the view
 Find me on [LinkedIn](https://www.linkedin.com/in/tzolov/), [X](https://x.com/christzolov), [Bluesky](https://bsky.app/profile/tzolov.bsky.social) or [GitHub](https://github.com/tzolov).
 
 For conference sessions and recordings, see [Talks & Publications](talks/index.md).
+
+## Photo credits
+
+The [homepage portrait](https://www.flickr.com/photos/bejug/55572460658) and [Talks banner](https://www.flickr.com/photos/bejug/55572460738) are by [Dimitris Doutsiopoulos](https://www.ddphotography.gr/), published by Devoxx Belgium under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Both photos were converted to WebP and framed with CSS.
