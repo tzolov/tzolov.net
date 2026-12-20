@@ -62,3 +62,14 @@ Remove `draft: true` when the article is ready. The native blog generates listin
 The existing workflow runs on pushes to `main` or manual dispatch. It builds with Python 3.13 and strict mode, uploads `site/` and deploys to GitHub Pages. Local builds do not deploy.
 
 When launch is approved, select GitHub Actions under repository Settings → Pages before triggering the workflow. Configure and verify the custom domain separately. The canonical URL and `docs/CNAME` already specify tzolov.net.
+
+## Republished articles
+
+The Spring engineering archive lives under `docs/writing/posts/YYYY/`.
+Keep the source publication date in `date.created` and the Spring article URL
+in `original_url`. The template uses that URL as the canonical link.
+Omit `original_url` for articles first published on tzolov.net.
+
+Images in `docs/assets/blog/` come from Spring's static assets, Spring AI
+documentation (v1.0.0-M4 and v1.1.0), Spring AI Examples and Spring Cloud
+Stream Applications. The five Anthropic workflow diagrams remain external.

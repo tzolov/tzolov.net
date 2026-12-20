@@ -68,6 +68,7 @@ categories = ["categories", "tags"]
 
 [project.markdown_extensions]
 abbr = {}
+tables = {}
 admonition = {}
 attr_list = {}
 footnotes = {}

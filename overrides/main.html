@@ -1,2 +1,8 @@
 {% extends "base.html" %}
-{# Template overrides go here, e.g. a custom footer or analytics block. #}
+{% block site_meta %}
+  {% if page and page.meta and page.meta.original_url %}
+    {{ super() | replace(page.canonical_url, page.meta.original_url) | safe }}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
