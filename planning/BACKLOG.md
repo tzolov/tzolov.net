@@ -2,8 +2,8 @@
 
 ## Editorial
 
-- [ ] Review the [original biography](about-source.md) for material worth restoring.
-- [ ] Replace the sample draft with a first article and check its excerpt, category and feed entry.
+- [x] Review the [original biography](about-source.md) for material worth restoring.
+- [ ] Write the first original tzolov.net article and check its excerpt, category and feed entry.
 - [ ] Add a Knowledge Base note with a concrete example and link it from the article.
 
 ## Release

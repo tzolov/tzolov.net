@@ -1,4 +1,23 @@
 # Talks & Publications
 
-- [Conference talks on Sessionize](https://sessionize.com/tzolov/)
-- [Articles on the Spring blog](https://spring.io/authors/tzolov)
+## Selected talks
+
+- **May 2026 · GeeCON, Kraków** — [Building Self-Correcting AI Agents](https://2026.geecon.org/speakers/info.html?id=1058). How an agent can use feedback to refine its answer over several attempts.
+- **April 2026 · Spring I/O, Barcelona** — [The Spring AI Ecosystem in 2026](https://2026.springio.net/sessions/the-spring-ai-ecosystem-in-2026-from-foundations-to-agents/), with Mark Pollack and Dariusz Jędrzejczyk. How context, tools and memory fit together in an agent.
+- **April 2026 · Voxxed Days Amsterdam** — [Watch the recording](https://youtu.be/48Ht5lE1jno) of my deep dive into integrating AI into Java applications, from the first model call to agent design.
+- **October 2025 · Devoxx Belgium, Antwerp** — [Unifying AI Integration with Model Context Protocol](https://m.devoxx.com/events/dvbe25/talks/14114/unifying-ai-integration-with-model-context-protocol).
+- **June 2024 · GOTO Amsterdam** — [Spring AI Is All You Need](https://gotopia.tech/experts/1817/christian-tzolov).
+
+[More conference appearances on Sessionize](https://sessionize.com/tzolov/#events)
+
+## Selected publications
+
+These articles first appeared on the Spring blog.
+
+- **November 2026** — [Human in the Loop with Spring AI 2.1](../writing/posts/2026/spring-ai-tool-call-confirmation-park-resume.md). How to pause a tool call for approval and resume it after a restart.
+- **June 2026** — [Tool Calling in Spring AI 2.0](../writing/posts/2026/spring-ai-composable-tool-calling.md). How to compose the steps of an agent's execution loop.
+- **February 2025** — [Introducing the Model Context Protocol Java SDK](https://spring.io/blog/2025/02/14/mcp-java-sdk-released-2), with Mark Pollack, David Soria Parra and Dariusz Jędrzejczyk.
+- **January 2025** — [Building Effective Agents with Spring AI](../writing/posts/2025/spring-ai-agentic-patterns.md). Examples of routing, parallel execution and iterative evaluation.
+- **May 2024** — [Structured Output](../writing/posts/2024/spring-ai-structured-output.md). How to turn a model response into a typed Java object.
+
+[Browse the engineering archive](../writing/index.md) · [Spring author profile](https://spring.io/authors/tzolov)
