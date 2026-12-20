@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <rect width="40" height="40" rx="9" fill="#087568"/>
-  <path d="M17 13a8 8 0 1 0 0 14M21 12h12m-6 0v16" fill="none" stroke="#fff" stroke-width="3.3" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><title>Circuit Spark</title><style>svg{color:#076f64}@media(prefers-color-scheme:dark){svg{color:#78decb}}</style><path d="M44 13L31 5 8 18V46L31 59 52 47" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 24H36M30 24V43" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(52 28) scale(1.1)" fill="#e58437" d="M0-10C1.7-3 3-1.7 10 0 3 1.7 1.7 3 0 10-1.7 3-3 1.7-10 0-3-1.7-1.7-3 0-10Z"/></svg>

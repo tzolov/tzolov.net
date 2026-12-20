@@ -112,3 +112,40 @@ body[data-md-color-primary][data-md-color-scheme="slate"] {
 
 /* Contain the sliding page title while it is offscreen. */
 .md-header__title { position: relative; overflow: clip; }
+
+/* Embedded SVGs inherit the selected site palette. */
+[data-md-color-scheme="default"] .md-logo img { color-scheme: light; }
+[data-md-color-scheme="slate"] .md-logo img { color-scheme: dark; }
+.md-header__button.md-logo img { height: 1.55rem; }
+
+.md-typeset .about-portrait img {
+  aspect-ratio: 2.55;
+  object-position: center 36%;
+}
+.conference-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  margin: 1rem 0;
+}
+.md-typeset .conference-photos figure { margin: 0; width: 100%; }
+.conference-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.23;
+  object-fit: cover;
+  object-position: center 73%;
+  border-radius: .32rem;
+}
+.md-typeset .conference-photos figcaption {
+  margin: .3rem 0 0;
+  text-align: left;
+  font: normal .64rem/1.5 system-ui, sans-serif;
+}
+@media (max-width: 600px) {
+  .md-typeset .about-portrait img { aspect-ratio: 1.7; }
+  .conference-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .conference-photos figure:first-child { grid-column: span 2; }
+  .conference-photos img { aspect-ratio: 1.5; }
+}

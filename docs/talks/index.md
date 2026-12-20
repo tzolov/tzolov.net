@@ -19,6 +19,21 @@ description: Conference talks, recordings and technical articles by Christian Tz
 
 [More conference appearances on Sessionize](https://sessionize.com/tzolov/#events)
 
+<div class="conference-photos">
+  <figure>
+    <img src="../assets/spring-io-2026.webp" width="2048" height="1536" loading="lazy" alt="Christian presenting Spring AI agent architecture on the main stage">
+    <figcaption>Spring I/O</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/javacon-rag.webp" width="1024" height="768" loading="lazy" alt="Christian explaining retrieval-augmented generation with a data flow diagram">
+    <figcaption>JavaCon</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/devoxx-evaluation.webp" width="2048" height="1536" loading="lazy" alt="Christian presenting a feedback loop for evaluating and refining model responses">
+    <figcaption>Devoxx Belgium</figcaption>
+  </figure>
+</div>
+
 ## Selected publications
 
 These articles first appeared on the Spring blog.
