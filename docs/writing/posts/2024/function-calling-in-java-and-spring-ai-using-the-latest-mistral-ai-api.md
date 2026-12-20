@@ -1,4 +1,5 @@
 ---
+description: "How to use Mistral AI function calling from Java, first with a low-level client and then with Spring AI."
 original_url: https://spring.io/blog/2024/03/06/function-calling-in-java-and-spring-ai-using-the-latest-mistral-ai-api
 date:
   created: 2024-03-06

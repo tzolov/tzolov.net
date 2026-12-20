@@ -1,4 +1,5 @@
 ---
+description: "How to migrate from ChatMemory to the Session API in Spring AI 2.1, with context compaction, recall and the behaviour changes to check."
 original_url: https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api
 date:
   created: 2026-11-30

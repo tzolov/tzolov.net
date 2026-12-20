@@ -1,4 +1,5 @@
 ---
+description: "The first version of the Spring AI Session API: an event log for agent conversations with turn-safe compaction, from its community project."
 original_url: https://spring.io/blog/2026/04/15/spring-ai-session-management
 date:
   created: 2026-04-15

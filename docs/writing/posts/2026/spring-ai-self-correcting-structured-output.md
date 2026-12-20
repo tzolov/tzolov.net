@@ -1,4 +1,5 @@
 ---
+description: "How Spring AI 2.0 validates model output against a schema and returns the specific errors to the model for another attempt."
 original_url: https://spring.io/blog/2026/06/23/spring-ai-self-correcting-structured-output
 date:
   created: 2026-06-23

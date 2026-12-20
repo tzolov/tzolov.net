@@ -1,4 +1,5 @@
 ---
+description: "How to rewrite and expand a question before retrieval, then filter and rerank the results with a decision model in Spring AI."
 original_url: https://spring.io/blog/2026/10/02/spring-ai-modular-rag-typesafe-jev
 date:
   created: 2026-10-02

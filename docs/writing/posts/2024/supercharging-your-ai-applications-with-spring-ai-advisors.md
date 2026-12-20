@@ -1,4 +1,5 @@
 ---
+description: "How Spring AI Advisors intercept requests and responses in a chain, and how to write your own advisor."
 original_url: https://spring.io/blog/2024/10/02/supercharging-your-ai-applications-with-spring-ai-advisors
 date:
   created: 2024-10-02

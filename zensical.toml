@@ -1,7 +1,7 @@
 [project]
 site_name = "Christian Tzolov"
 site_url = "https://tzolov.net/"
-site_description = "AI infrastructure, agent architecture and open-source engineering."
+site_description = "Agent infrastructure and open-source engineering."
 site_author = "Christian Tzolov"
 extra_css = ["stylesheets/extra.css"]
 copyright = "© 2026 Christian Tzolov. Views are my own."

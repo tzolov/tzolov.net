@@ -1,4 +1,5 @@
 ---
+description: "How an agent can ask clarifying questions before it acts, using AskUserQuestionTool in Spring AI."
 original_url: https://spring.io/blog/2026/01/16/spring-ai-ask-user-question-tool
 date:
   created: 2026-01-16

@@ -1,4 +1,5 @@
 ---
+description: "How to stream database changes with a Debezium CDC source and turn them into metrics in Prometheus and Grafana with Spring Cloud Data Flow."
 original_url: https://spring.io/blog/2020/12/14/case-study-change-data-capture-cdc-analysis-with-cdc-debezium-source-and-analytics-sink-in-real-time
 date:
   created: 2020-12-14
@@ -59,7 +60,7 @@ The Spring Cloud Data Flow [CDC Source](https://github.com/spring-cloud/stream-a
 
 Note
 
-The `CDC source` implementation embeds the [Debezium Engine](https://debezium.io/documentation/reference/development/engine.html) and it does not depend on Apache Kafka nor ZooKeeper! You can use the `CDC source` along with any of the supported message binders! The the `Debezium Engine` though comes with some [limitations](https://debezium.io/documentation/reference/development/engine.html#_handling_failures) to be considered.
+The `CDC source` implementation embeds the [Debezium Engine](https://debezium.io/documentation/reference/development/engine.html) and it does not depend on Apache Kafka nor ZooKeeper! You can use the `CDC source` along with any of the supported message binders! The `Debezium Engine` though comes with some [limitations](https://debezium.io/documentation/reference/development/engine.html#_handling_failures) to be considered.
 
 CDC Debezium Supplier
 -----------------------------------------------
@@ -86,7 +87,7 @@ The users of the supplier can subscribe to the returned `Flux<Message<?>`, which
 
 If the `cdc.flattening.enabled` property is set to `true`, then only the `after` section is passed as a standalone message.
 
-In order to invoke the CDC supplier, we need to specify a source database to receive the CDC events from. The `cdc.connector` property is used to choose between the supported `mysql`, `postgres`, `sql server`, `db2`, `oracle`, `cassandra` and `mongo` source database types.. The `cdc.config.database.*` properties help to configure the the source access. Here is a sample configuration for connecting to a MySQL databases:
+In order to invoke the CDC supplier, we need to specify a source database to receive the CDC events from. The `cdc.connector` property is used to choose between the supported `mysql`, `postgres`, `sql server`, `db2`, `oracle`, `cassandra` and `mongo` source database types.. The `cdc.config.database.*` properties help to configure the source access. Here is a sample configuration for connecting to a MySQL databases:
 
     # DB type
     cdc.connector=mysql
@@ -159,7 +160,7 @@ Once injected into a custom application, users can directly invoke the `accept()
 
 The [Message](https://docs.spring.io/spring-integration/reference/message.html) is a generic container for data. Each Message instance includes a `payload` and `headers` containing user-extensible properties as key-value pairs. The SpEL expressions are used to access message’s headers and payload to compute metrics amounts and tags. For example a counter metrics can have a value `amount` computed from the size of the input message payload add a `my_tag` tag, extracted from the `kind` header value:
 
-    analytics.amount-expression=payload.lenght()
+    analytics.amount-expression=payload.length()
     analytics.tag.expression.my_tag=headers['kind']
 
 The Analytics consumer configuration properties start with the `analytics.*` prefix. Consult the [AnalyticsConsumerProperties](https://github.com/spring-cloud/stream-applications/blob/v2020.0.0/functions/consumer/analytics-consumer/src/main/java/org/springframework/cloud/fn/consumer/analytics/AnalyticsConsumerProperties.java) for the available analytics properties. The monitoring configuration properties start with a `management.metrics.export` prefix. For configuring a particular monitoring system follow the provided [configuration instructions](https://docs.spring.io/spring-boot/docs/2.3.1.RELEASE/reference/html/production-ready-features.html#production-ready-metrics-export).

@@ -15,9 +15,9 @@ description: Conference talks, recordings and technical articles by Christian Tz
 - **October 2026 · Devoxx Belgium, Antwerp** — [Exquisite Evals for Skills & MCPs](https://m.devoxx.com/events/dvbe26/talks/21690/exquisite-evals-for-skills-&-mcps), with James Ward. How to measure whether a skill or an MCP server makes an agent more accurate and uses fewer tokens. [Recording](https://youtu.be/mebPFAKSpzw)
 - **May 2026 · GeeCON, Kraków** — [Building Self-Correcting AI Agents](https://2026.geecon.org/speakers/info.html?id=1058). How an agent can use feedback to refine its answer over several attempts.
 - **April 2026 · Spring I/O, Barcelona** — [The Spring AI Ecosystem in 2026](https://2026.springio.net/sessions/the-spring-ai-ecosystem-in-2026-from-foundations-to-agents/), with Mark Pollack and Dariusz Jędrzejczyk. How context, tools and memory fit together in an agent.
-- **April 2026 · Voxxed Days Amsterdam** — [Watch the recording](https://youtu.be/48Ht5lE1jno) of my deep dive into integrating AI into Java applications, from the first model call to agent design.
+- **April 2026 · Voxxed Days Amsterdam** — [Integrating AI into Your Java Applications](https://m.devoxx.com/events/vdams26/talks/12905/integrating-ai-into-your-java-applications-a-spring-ai-deep-dive-from-fundamentals-to-agentic-patterns). A deep dive from the first model call to agent design. [Recording](https://youtu.be/48Ht5lE1jno)
 - **October 2025 · Devoxx Belgium, Antwerp** — [Unifying AI Integration with Model Context Protocol](https://m.devoxx.com/events/dvbe25/talks/14114/unifying-ai-integration-with-model-context-protocol), with Dariusz Jędrzejczyk.
-- **June 2024 · GOTO Amsterdam** — [Spring AI Is All You Need](https://gotopia.tech/experts/1817/christian-tzolov).
+- **June 2024 · GOTO Amsterdam** — [Spring AI Is All You Need](https://gotopia.tech/sessions/3314/spring-ai-is-all-you-need).
 
 [More conference appearances on Sessionize](https://sessionize.com/tzolov/#events)
 

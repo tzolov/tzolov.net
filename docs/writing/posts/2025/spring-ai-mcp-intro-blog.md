@@ -1,4 +1,5 @@
 ---
+description: "How to build MCP servers and clients with the Spring AI Boot Starters and annotations, using a weather example."
 original_url: https://spring.io/blog/2025/09/16/spring-ai-mcp-intro-blog
 date:
   created: 2025-09-16
@@ -246,7 +247,7 @@ CallToolResult weather = client.callTool(
 Connect your MCP server to popular AI applications:
 - [Cline](https://docs.cline.bot/mcp/mcp-overview) - AI coding assistant for VS Code
 - [VS Code MCP](https://code.visualstudio.com/docs/copilot/customization/mcp-servers) - GitHub Copilot MCP integration
-- [Cursor MCP](https://docs.cursor.com/en/context/mcp)
+- [Cursor MCP](https://cursor.com/docs/context/mcp)
 - [Non-Java MCP client](https://modelcontextprotocol.io/docs/develop/build-client) - Build MCP Client using with other (non-Java) SDKs
 - ...
 

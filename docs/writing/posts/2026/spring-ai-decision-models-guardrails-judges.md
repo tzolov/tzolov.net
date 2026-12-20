@@ -1,4 +1,5 @@
 ---
+description: "How decision models return typed answers with probabilities in Spring AI 2.1, and how to build a guardrail and a judge with them."
 original_url: https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges
 date:
   created: 2026-11-26

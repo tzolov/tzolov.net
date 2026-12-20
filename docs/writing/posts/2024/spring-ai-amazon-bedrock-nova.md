@@ -1,4 +1,5 @@
 ---
+description: "How to use Amazon Nova models from Spring AI through the Bedrock Converse API, with text, image, video, document and function calling examples."
 original_url: https://spring.io/blog/2024/12/10/spring-ai-amazon-bedrock-nova
 date:
   created: 2024-12-10

@@ -1,4 +1,5 @@
 ---
+description: "How AutoMemoryTools gives Spring AI agents a file-based long-term memory that persists across sessions."
 original_url: https://spring.io/blog/2026/04/07/spring-ai-agentic-patterns-6-memory-tools
 date:
   created: 2026-04-07

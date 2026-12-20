@@ -1,4 +1,5 @@
 ---
+description: "How typed questions and calibrated probabilities replace prompts and parsing for quick decisions in Spring AI applications."
 original_url: https://spring.io/blog/2026/09/21/spring-ai-typesafe-structured-judgment
 date:
   created: 2026-09-21

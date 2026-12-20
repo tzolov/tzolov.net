@@ -1,4 +1,5 @@
 ---
+description: "How Spring AI output converters turn a model's text response into Java objects, lists and maps."
 original_url: https://spring.io/blog/2024/05/09/spring-ai-structured-output
 date:
   created: 2024-05-09

@@ -1,4 +1,5 @@
 ---
+description: "How to send audio to OpenAI models and receive spoken answers with Spring AI, with a voice chatbot demo."
 original_url: https://spring.io/blog/2024/12/05/spring-ai-audio-modality
 date:
   created: 2024-12-05

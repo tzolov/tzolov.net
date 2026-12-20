@@ -1,4 +1,5 @@
 ---
+description: "How the Spring AI Message API combines text with images and other media for multimodal language models."
 original_url: https://spring.io/blog/2024/04/19/spring-ai-multimodality-orbis-sensualium-pictus
 date:
   created: 2024-04-19
@@ -27,7 +28,7 @@ These foundational principles of learning were articulated by the father of mode
 
 Contrary to those principles, in the past, our approach to Machine Learning was often focused on specialised models tailored to process a single modality. For instance, we developed audio models for tasks like text-to-speech or speech-to-text, and computer vision models for tasks such as object detection and classification.
 
-However, a new wave of multimodal large language models starts to emerge. Examples include OpenAI's GPT-4o, Google's Vertex AI Gemini Pro 1.5, Anthropic's Claude3, and open source offerings LLaVA and balklava are able to accept multiple inputs, including text images, audio and video and generate text responses by integrating these inputs.
+However, a new wave of multimodal large language models starts to emerge. Examples include OpenAI's GPT-4o, Google's Vertex AI Gemini Pro 1.5, Anthropic's Claude3, and open source offerings LLaVA and BakLLaVA are able to accept multiple inputs, including text images, audio and video and generate text responses by integrating these inputs.
 
 The multimodal large language model (LLM) features __enable the models to process and generate text in conjunction with other modalities such as images, audio, or video.__
 

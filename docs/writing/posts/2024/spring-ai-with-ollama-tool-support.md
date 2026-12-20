@@ -1,4 +1,5 @@
 ---
+description: "How to let local Ollama models call Java functions through Spring AI, and which limitations applied at release."
 original_url: https://spring.io/blog/2024/07/26/spring-ai-with-ollama-tool-support
 date:
   created: 2024-07-26

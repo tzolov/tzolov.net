@@ -1,4 +1,5 @@
 ---
+description: "How letting the model search for tools on demand cut token use by 34-64% in preliminary Spring AI measurements."
 original_url: https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov
 date:
   created: 2025-12-11

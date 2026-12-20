@@ -1,4 +1,5 @@
 ---
+description: "How Spring AI agents discover and load reusable skills on demand, with any supported model."
 original_url: https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills
 date:
   created: 2026-01-13

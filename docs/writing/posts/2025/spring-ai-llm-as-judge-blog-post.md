@@ -1,4 +1,5 @@
 ---
+description: "How to evaluate model answers with a second model and retry the weak ones, using Spring AI Recursive Advisors."
 original_url: https://spring.io/blog/2025/11/10/spring-ai-llm-as-judge-blog-post
 date:
   created: 2025-11-10

@@ -1,4 +1,5 @@
 ---
+description: "How to run GGUF models from Hugging Face locally with Ollama and Spring AI, including automatic model pulling."
 original_url: https://spring.io/blog/2024/10/22/leverage-the-power-of-45k-free-hugging-face-models-with-spring-ai-and-ollama
 date:
   created: 2024-10-22
@@ -51,7 +52,7 @@ spring.ai.ollama.chat.options.model=hf.co/bartowski/gemma-2-2b-it-GGUF
 spring.ai.ollama.init.pull-model-strategy=always
 ```
 
-- __spring.ai.ollama.chat.options.model__: Specifies the Hugging Face GGUF model to use using theformat: `hf.co/{username}/{repository}`
+- __spring.ai.ollama.chat.options.model__: Specifies the Hugging Face GGUF model to use using the format: `hf.co/{username}/{repository}`
 - __spring.ai.ollama.init.pull-model-strategy=always__: Enables automatic model pulling at startup time. For production, you should pre-download the models to avoid delays: `ollama pull hf.co/bartowski/gemma-2-2b-it-GGUF`.
 
 __Note__: [Auto-pulling](https://docs.spring.io/spring-ai/reference/api/chat/ollama-chat.html#auto-pulling-models) is available in Spring AI 1.0.0-SNAPSHOT and the upcoming M4 release. For M3, pre-download models (`ollama pull hf.co/{username}/{repository}`).

@@ -1,4 +1,5 @@
 ---
+description: "How to use models hosted on the NVIDIA LLM API from Spring AI through its OpenAI-compatible endpoint."
 original_url: https://spring.io/blog/2024/08/20/spring-ai-with-nvidia-llm-api
 date:
   created: 2024-08-20
@@ -76,8 +77,8 @@ Key points:
 * The `api-key` is set to your NVIDIA API key.
 * The `base-url` is set to NVIDIA's LLM API endpoint: https://integrate.api.nvidia.com
 * The `model` is set to one of the models available on NVIDIA's LLM API.
-* The NVIDIA LLM API reuquires the `max-tokens` to be explicitly set or a server error will be thrown.
-* Since the NVIDIA LLM API is LLM only we can disable the embedding endpong: `embedding.enabled=false`.
+* The NVIDIA LLM API requires the `max-tokens` to be explicitly set or a server error will be thrown.
+* Since the NVIDIA LLM API is LLM only we can disable the embedding endpoint: `embedding.enabled=false`.
 
 Check the reference documentation for the complete list of [configuration properties](https://docs.spring.io/spring-ai/reference/api/chat/nvidia-chat.html#_chat_properties).
 

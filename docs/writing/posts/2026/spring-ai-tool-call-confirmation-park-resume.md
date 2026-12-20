@@ -1,4 +1,5 @@
 ---
+description: "How to pause a tool call for human approval in Spring AI 2.1 and resume it later, even in another process after a restart."
 original_url: https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume
 date:
   created: 2026-11-24

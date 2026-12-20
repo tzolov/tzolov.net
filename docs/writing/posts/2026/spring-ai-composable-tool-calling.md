@@ -1,4 +1,5 @@
 ---
+description: "How Spring AI 2.0 moves the tool calling loop into the advisor chain, where you can observe it and combine it with memory and validation."
 original_url: https://spring.io/blog/2026/06/15/spring-ai-composable-tool-calling
 date:
   created: 2026-06-15

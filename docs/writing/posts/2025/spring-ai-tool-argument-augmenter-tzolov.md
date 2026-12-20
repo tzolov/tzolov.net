@@ -1,4 +1,5 @@
 ---
+description: "How to capture a model's reasoning for each tool call by adding arguments to the tool schema in Spring AI."
 original_url: https://spring.io/blog/2025/12/23/spring-ai-tool-argument-augmenter-tzolov
 date:
   created: 2025-12-23

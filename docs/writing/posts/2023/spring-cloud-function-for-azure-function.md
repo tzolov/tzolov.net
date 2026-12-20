@@ -1,4 +1,5 @@
 ---
+description: "How to write business logic as Java functions with Spring Cloud Function and run them on Azure Functions."
 original_url: https://spring.io/blog/2023/02/24/spring-cloud-function-for-azure-function
 date:
   created: 2023-02-24

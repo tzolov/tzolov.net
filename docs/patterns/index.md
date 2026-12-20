@@ -12,7 +12,7 @@ Each note starts with a concrete problem. The linked articles show the code and 
 
 The session is not the model's context. We keep every event in an append-only log, including the tool calls and their results, and give the model a smaller view of that log. In our demo the view held only the last two turns, so the model searched the log and found the order number in the first message. A summary in the view can also carry such facts forward, but it is lossy and adds a model call to each compaction.
 
-[Session history and compaction](../writing/posts/2026/spring-ai-session-management.md) · [Long-term memory](../writing/posts/2026/spring-ai-agentic-patterns-6-memory-tools.md) · [All articles](/writing/category/agent-architecture/)
+[Session history and compaction](../writing/posts/2026/spring-ai-chat-memory-to-session-api.md) · [Long-term memory](../writing/posts/2026/spring-ai-agentic-patterns-6-memory-tools.md) · [All articles](/writing/category/agent-architecture/)
 
 ## Tool Calling
 

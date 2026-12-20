@@ -26,7 +26,6 @@ Then open <http://localhost:8000>. For the same strict build that CI runs:
 | `docs/` | Site content. Everything here is published. |
 | `docs/writing/posts/` | Blog posts, one Markdown file each |
 | `docs/patterns/` | Knowledge Base notes |
-| `planning/` | Roadmap, backlog and decisions. Excluded from the site. |
 | `overrides/` | Template overrides |
 | `zensical.toml` | Site configuration |
 | `.github/workflows/publish.yml` | Build and deploy to GitHub Pages |
@@ -37,6 +36,7 @@ Add a file to `docs/writing/posts/`:
 
 ```markdown
 ---
+description: One sentence for search results and link previews
 date:
   created: 2026-12-20
 categories:
@@ -63,7 +63,7 @@ Remove `draft: true` when the article is ready. The native blog generates listin
 
 Pushes and pull requests to `main` run a strict build with Python 3.13. Only a manual run of [the workflow](https://github.com/tzolov/tzolov.net/actions/workflows/publish.yml) on `main` uploads `site/` and deploys to GitHub Pages.
 
-When launch is approved, select GitHub Actions under repository Settings → Pages before triggering the workflow. Configure and verify the custom domain separately. The canonical URL and `docs/CNAME` already specify tzolov.net.
+The site is served at <https://tzolov.net>. The custom domain and HTTPS are configured under repository Settings → Pages, which uses GitHub Actions as its source.
 
 ## Republished articles
 
@@ -71,6 +71,8 @@ The Spring engineering archive lives under `docs/writing/posts/YYYY/`.
 Keep the source publication date in `date.created` and the Spring article URL
 in `original_url`. The template uses that URL as the canonical link.
 Omit `original_url` for articles first published on tzolov.net.
+
+Every page shares `docs/assets/social-card.png` as its link preview image.
 
 Images in `docs/assets/blog/` come from Spring's static assets, Spring AI
 documentation (v1.0.0-M4 and v1.1.0), Spring AI Examples and Spring Cloud

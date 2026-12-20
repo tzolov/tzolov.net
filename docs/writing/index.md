@@ -1,5 +1,5 @@
 ---
-description: Engineering articles by Christian Tzolov on AI infrastructure, agent architecture, model evaluation and distributed systems.
+description: Engineering articles by Christian Tzolov on agent infrastructure, tool calling, model evaluation and distributed systems.
 ---
 
 # Blog

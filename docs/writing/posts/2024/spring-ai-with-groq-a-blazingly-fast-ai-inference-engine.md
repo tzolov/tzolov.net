@@ -1,4 +1,5 @@
 ---
+description: "How to use Groq's fast inference from Spring AI through its OpenAI-compatible API, including tool calling and the limits to expect."
 original_url: https://spring.io/blog/2024/07/31/spring-ai-with-groq-a-blazingly-fast-ai-inference-engine
 date:
   created: 2024-07-31

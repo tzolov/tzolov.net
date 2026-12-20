@@ -1,4 +1,5 @@
 ---
+description: "How to convert Spring AI tool responses from JSON to TOON, XML, CSV or YAML, so you can compare formats in your own application."
 original_url: https://spring.io/blog/2025/11/25/spring-ai-tool-response-formats
 date:
   created: 2025-11-25

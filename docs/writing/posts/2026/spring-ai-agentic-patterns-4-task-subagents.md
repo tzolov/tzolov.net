@@ -1,4 +1,5 @@
 ---
+description: "How to delegate work to specialized subagents, each with its own context window, tools and model, in Spring AI."
 original_url: https://spring.io/blog/2026/01/27/spring-ai-agentic-patterns-4-task-subagents
 date:
   created: 2026-01-27

@@ -1,4 +1,5 @@
 ---
+description: "How recursive advisors loop through the Spring AI advisor chain for tool calling, output validation and evaluation."
 original_url: https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors
 date:
   created: 2025-11-04

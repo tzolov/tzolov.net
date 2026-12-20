@@ -1,4 +1,5 @@
 ---
+description: "How an MCP server adds or removes tools at runtime, and how Spring AI clients learn about the change without a restart."
 original_url: https://spring.io/blog/2025/05/04/spring-ai-dynamic-tool-updates-with-mcp
 date:
   created: 2025-05-04
@@ -25,7 +26,7 @@ The related example code is available here: [Dynamic Tool Update Example](https:
 
 Before diving into dynamic tool updates, let's understand what MCP is and why it matters:
 
-[The Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) is a standardized interface that allows AI applicaitons and Agents to: **Access external tools** , **Retrieve resources** , **Use prompt templates** .
+[The Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) is a standardized interface that allows AI applications and Agents to: **Access external tools** , **Retrieve resources** , **Use prompt templates** .
 
 MCP follows a [client-server architecture](https://modelcontextprotocol.io/docs/concepts/architecture): **MCP Servers** - expose tools, resources, and prompts; **MCP Clients** - connect to servers and use their capabilities; **AI Models** - interact with the world through these clients
 
@@ -104,7 +105,7 @@ The `McpSyncServer` class provides methods for tool management:
 - `removeTool(String)` - Removes a tool by name
 - `notifyToolsListChanged()` - Notifies clients about tool changes
 
-> **NOTE:** you can add and/or remove Tools only after the Clinet/Server connection has been initialized.
+> **NOTE:** you can add and/or remove Tools only after the Client/Server connection has been initialized.
 
 ### Client-Side Implementation
 

@@ -1,4 +1,5 @@
 ---
+description: Christian Tzolov builds open-source infrastructure for AI agents and writes about tool calling, agent memory and recovery.
 hide:
   - navigation
   - toc

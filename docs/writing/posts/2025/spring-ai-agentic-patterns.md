@@ -1,4 +1,5 @@
 ---
+description: "Five workflow patterns from Anthropic's research on effective agents, implemented with Spring AI."
 original_url: https://spring.io/blog/2025/01/21/spring-ai-agentic-patterns
 date:
   created: 2025-01-21

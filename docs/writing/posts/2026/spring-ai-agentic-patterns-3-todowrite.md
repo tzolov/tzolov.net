@@ -1,4 +1,5 @@
 ---
+description: "How an explicit task list keeps an agent from skipping steps in long tasks, using TodoWriteTool in Spring AI."
 original_url: https://spring.io/blog/2026/01/20/spring-ai-agentic-patterns-3-todowrite
 date:
   created: 2026-01-20

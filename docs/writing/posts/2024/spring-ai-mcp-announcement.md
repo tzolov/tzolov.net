@@ -1,4 +1,5 @@
 ---
+description: "Introducing Spring AI MCP, a Java SDK for the Model Context Protocol that connects AI models to tools and data sources."
 original_url: https://spring.io/blog/2024/12/11/spring-ai-mcp-announcement
 date:
   created: 2024-12-11
@@ -45,7 +46,7 @@ Spring AI MCP GitHub: https://github.com/spring-projects-experimental/spring-ai-
 
 ### Maven Dependencies
 
-Add one of the following dependecies to your Maven project:
+Add one of the following dependencies to your Maven project:
 
 ```xml
 <dependency>

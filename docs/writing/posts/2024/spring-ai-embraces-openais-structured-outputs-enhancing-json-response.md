@@ -1,4 +1,5 @@
 ---
+description: "How Spring AI supports OpenAI Structured Outputs, which make model responses follow a JSON schema."
 original_url: https://spring.io/blog/2024/08/09/spring-ai-embraces-openais-structured-outputs-enhancing-json-response
 date:
   created: 2024-08-09

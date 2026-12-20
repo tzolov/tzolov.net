@@ -13,7 +13,7 @@ I'm Christian Tzolov, a software engineer based in Amsterdam. I build open-sourc
 
 My background is in [distributed systems and data integration](https://gotopia.tech/experts/1817/christian-tzolov). I worked full time on Spring Cloud Data Flow for years, and contributed to Spring Integration along the way. Many agent orchestration problems look familiar from there. An agent that waits hours for an approval may continue in another process, so its state has to live outside the one that started the work. When it resumes, it must not run the same action twice.
 
-I write about this in my articles on [session history](writing/posts/2026/spring-ai-session-management.md) and [tool calls that survive a restart](writing/posts/2026/spring-ai-tool-call-confirmation-park-resume.md).
+I write about this in my articles on [session history](writing/posts/2026/spring-ai-chat-memory-to-session-api.md) and [tool calls that survive a restart](writing/posts/2026/spring-ai-tool-call-confirmation-park-resume.md).
 
 ## Open-source work
 
