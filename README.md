@@ -61,7 +61,7 @@ Remove `draft: true` when the article is ready. The native blog generates listin
 
 ## Deployment
 
-The existing workflow runs on pushes to `main` or manual dispatch. It builds with Python 3.13 and strict mode, uploads `site/` and deploys to GitHub Pages. Local builds do not deploy.
+Pushes and pull requests to `main` run a strict build with Python 3.13. Only a manual run of [the workflow](https://github.com/tzolov/tzolov.net/actions/workflows/publish.yml) on `main` uploads `site/` and deploys to GitHub Pages.
 
 When launch is approved, select GitHub Actions under repository Settings → Pages before triggering the workflow. Configure and verify the custom domain separately. The canonical URL and `docs/CNAME` already specify tzolov.net.
 

@@ -5,7 +5,7 @@
 - Confirm permission for the [portrait](https://www.flickr.com/photos/bejug/55572460658) and [stage photo](https://www.flickr.com/photos/bejug/55572460738). Devoxx Belgium lists both under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The site credits Dimitris Doutsiopoulos and links the source and license. The WebP files preserve the full frames, with CSS framing on the site. Confirm coverage for professional use and presentation or obtain separate permission.
 - Check publication rights for the imported Spring articles and illustrations, including five externally hosted Anthropic diagrams. Author credits and canonical links are in place.
 - Review eight links that blocked automatic checks. Four are on console.groq.com, three on LinkedIn and one on Towards Deep Learning. The other 422 distinct HTTPS destinations returned 200.
-- When authorized, test the Pages workflow in GitHub. All five action references resolved, and the YAML, deployment permissions and main branch trigger were checked locally. No remote is configured. A push to main triggers deployment.
+- Pushes and pull requests to `main` run the strict build. After launch approval, configure Pages and manually run the deployment workflow on `main`.
 
 ## Verified locally
 

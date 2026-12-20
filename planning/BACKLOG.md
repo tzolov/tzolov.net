@@ -8,6 +8,6 @@
 
 ## Release
 
-- [ ] Confirm the repository URL before adding a source link.
+- [x] Confirm [the repository](https://github.com/tzolov/tzolov.net). Keep the source link off the site while the repository is private.
 - [ ] Review [ADR 0001](decisions/0001-static-site-generator.md) with Christian.
 - [ ] After launch approval, configure Pages and verify the workflow, DNS and HTTPS.
